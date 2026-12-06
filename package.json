@@ -11,7 +11,7 @@
     "prebuild": "node packages/tokens/scripts/build.mjs",
     "build": "next build",
     "start": "next start",
-    "test": "node --test lib/core.test.ts lib/icons.test.ts lib/components.test.ts lib/a11y.test.ts lib/design-system.test.ts lib/templates.test.ts lib/support.test.ts lib/docs.test.ts lib/publish-terms.test.ts packages/tokens/test/tokens.test.mjs",
+    "test": "node --test lib/core.test.ts lib/icons.test.ts lib/components.test.ts lib/a11y.test.ts lib/design-system.test.ts lib/templates.test.ts lib/support.test.ts lib/docs.test.ts lib/publish-terms.test.ts lib/mirror.test.ts packages/tokens/test/tokens.test.mjs",
     "test:packages": "node packages/run-tests.mjs",
     "test:all": "npm test && npm run test:packages && npm run test --prefix packages/ui",
     "icons:gen": "node scripts/gen-icons.mjs",

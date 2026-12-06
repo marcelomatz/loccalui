@@ -2,6 +2,15 @@
 
 Gerado por changesets a cada release. Entradas prefixadas pelo nome do componente.
 
+## 0.3.0
+
+### Minor
+
+- file-type-icon: componente novo. Icones de arquivo por linguagem e formato (HTML, CSS, JS, TS, Go, Rust, C, C++, Python, Java e dezenas de outros), por extensao ou nome completo
+- code-view: componente novo. Visualizador de codigo com realce de sintaxe proprio, numeracao de linhas, quebra opcional e virtualizacao para arquivos grandes
+- file-tree: arquivos passam a usar os icones de `file-type-icon`
+- core: `tokenize`, `tokenizeLinesOf`, `highlightToHtml`, `languageForFile`, `fileIconFor` e `fileIconSvg` (0.1.1)
+
 ## 0.2.0
 
 ### Minor

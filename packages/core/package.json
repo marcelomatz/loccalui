@@ -1,6 +1,6 @@
 {
   "name": "@loccal/core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Loccal Core: nucleo headless vanilla (maquinas de estado, teclado, ARIA, foco, i18n e tokens CSS) do Loccal UI.",
   "license": "MIT",
   "author": "Marcelo Matzembacher",

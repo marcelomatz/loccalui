@@ -1,6 +1,6 @@
 {
   "package": "@loccal/ui",
-  "baseline": "0.1.0",
+  "baseline": "0.3.0",
   "modules": {
     "accordion": {
       "since": "0.1.0",
@@ -2106,6 +2106,71 @@
         }
       }
     },
+    "code-view": {
+      "since": "0.3.0",
+      "exports": {
+        "CodeView": {
+          "kind": "function",
+          "since": "0.3.0",
+          "props": {
+            "aria-label": {
+              "type": "string | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "className": {
+              "type": "string | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "code": {
+              "type": "string",
+              "optional": false,
+              "since": "0.3.0"
+            },
+            "fileName": {
+              "type": "string | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "highlightLines": {
+              "type": "number[] | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "language": {
+              "type": "string | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "lineHeight": {
+              "type": "number | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "lineNumbers": {
+              "type": "boolean | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "startLine": {
+              "type": "number | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "wrap": {
+              "type": "boolean | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            }
+          }
+        },
+        "CodeViewProps": {
+          "kind": "type",
+          "since": "0.3.0"
+        }
+      }
+    },
     "collapsible": {
       "since": "0.1.0",
       "exports": {
@@ -3118,6 +3183,46 @@
         }
       }
     },
+    "file-type-icon": {
+      "since": "0.3.0",
+      "exports": {
+        "FileTypeIcon": {
+          "kind": "function",
+          "since": "0.3.0",
+          "props": {
+            "className": {
+              "type": "string | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "isDir": {
+              "type": "boolean | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "name": {
+              "type": "string",
+              "optional": false,
+              "since": "0.3.0"
+            },
+            "open": {
+              "type": "boolean | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
+            "size": {
+              "type": "number | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            }
+          }
+        },
+        "FileTypeIconProps": {
+          "kind": "type",
+          "since": "0.3.0"
+        }
+      }
+    },
     "hash-chain": {
       "since": "0.1.0",
       "exports": {
@@ -3758,17 +3863,17 @@
         },
         "BinaryIcon": {
           "kind": "function",
-          "since": "next",
+          "since": "0.3.0",
           "props": {
             "size": {
               "type": "string | number | undefined",
               "optional": true,
-              "since": "next"
+              "since": "0.3.0"
             },
             "title": {
               "type": "string | undefined",
               "optional": true,
-              "since": "next"
+              "since": "0.3.0"
             }
           }
         },
@@ -4894,17 +4999,17 @@
         },
         "FileCogIcon": {
           "kind": "function",
-          "since": "next",
+          "since": "0.3.0",
           "props": {
             "size": {
               "type": "string | number | undefined",
               "optional": true,
-              "since": "next"
+              "since": "0.3.0"
             },
             "title": {
               "type": "string | undefined",
               "optional": true,
-              "since": "next"
+              "since": "0.3.0"
             }
           }
         },
@@ -8435,17 +8540,17 @@
         },
         "BinaryIcon": {
           "kind": "function",
-          "since": "next",
+          "since": "0.3.0",
           "props": {
             "size": {
               "type": "string | number | undefined",
               "optional": true,
-              "since": "next"
+              "since": "0.3.0"
             },
             "title": {
               "type": "string | undefined",
               "optional": true,
-              "since": "next"
+              "since": "0.3.0"
             }
           }
         },
@@ -9331,17 +9436,17 @@
         },
         "FileCogIcon": {
           "kind": "function",
-          "since": "next",
+          "since": "0.3.0",
           "props": {
             "size": {
               "type": "string | number | undefined",
               "optional": true,
-              "since": "next"
+              "since": "0.3.0"
             },
             "title": {
               "type": "string | undefined",
               "optional": true,
-              "since": "next"
+              "since": "0.3.0"
             }
           }
         },
@@ -14236,6 +14341,53 @@
         }
       }
     },
+    "lib/file-icons": {
+      "since": "0.3.0",
+      "exports": {
+        "fileIconFor": {
+          "kind": "function",
+          "since": "0.3.0"
+        },
+        "FileIconSpec": {
+          "kind": "type",
+          "since": "0.3.0"
+        },
+        "fileIconSvg": {
+          "kind": "function",
+          "since": "0.3.0",
+          "props": {
+            "color": {
+              "type": "string",
+              "optional": false,
+              "since": "0.3.0"
+            },
+            "id": {
+              "type": "string",
+              "optional": false,
+              "since": "0.3.0"
+            },
+            "ink": {
+              "type": "string",
+              "optional": false,
+              "since": "0.3.0"
+            },
+            "label": {
+              "type": "string",
+              "optional": false,
+              "since": "0.3.0"
+            }
+          }
+        },
+        "fileIconTypes": {
+          "kind": "value",
+          "since": "0.3.0"
+        },
+        "fileTypeId": {
+          "kind": "function",
+          "since": "0.3.0"
+        }
+      }
+    },
     "lib/file-kind": {
       "since": "0.1.0",
       "exports": {
@@ -14775,6 +14927,43 @@
         "shellTabName": {
           "kind": "function",
           "since": "0.1.0"
+        }
+      }
+    },
+    "lib/syntax": {
+      "since": "0.3.0",
+      "exports": {
+        "highlightToHtml": {
+          "kind": "function",
+          "since": "0.3.0"
+        },
+        "languageForFile": {
+          "kind": "function",
+          "since": "0.3.0"
+        },
+        "LanguageId": {
+          "kind": "type",
+          "since": "0.3.0"
+        },
+        "resolveLanguage": {
+          "kind": "function",
+          "since": "0.3.0"
+        },
+        "Token": {
+          "kind": "type",
+          "since": "0.3.0"
+        },
+        "tokenize": {
+          "kind": "function",
+          "since": "0.3.0"
+        },
+        "tokenizeLinesOf": {
+          "kind": "function",
+          "since": "0.3.0"
+        },
+        "TokenType": {
+          "kind": "type",
+          "since": "0.3.0"
         }
       }
     },

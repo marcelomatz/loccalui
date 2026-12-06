@@ -1,6 +1,6 @@
 {
   "name": "@loccal/ui",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Loccal UI: biblioteca de componentes React com Tailwind 4, custom elements e CSS para web e desktop.",
   "license": "MIT",
   "author": "Marcelo Matzembacher",
@@ -179,6 +179,11 @@
       "import": "./dist/components/ui/checkbox.js",
       "default": "./dist/components/ui/checkbox.js"
     },
+    "./code-view": {
+      "types": "./dist/components/ui/code-view.d.ts",
+      "import": "./dist/components/ui/code-view.js",
+      "default": "./dist/components/ui/code-view.js"
+    },
     "./collapsible": {
       "types": "./dist/components/ui/collapsible.d.ts",
       "import": "./dist/components/ui/collapsible.js",
@@ -243,6 +248,11 @@
       "types": "./dist/components/ui/file-tree.d.ts",
       "import": "./dist/components/ui/file-tree.js",
       "default": "./dist/components/ui/file-tree.js"
+    },
+    "./file-type-icon": {
+      "types": "./dist/components/ui/file-type-icon.d.ts",
+      "import": "./dist/components/ui/file-type-icon.js",
+      "default": "./dist/components/ui/file-type-icon.js"
     },
     "./hash-chain": {
       "types": "./dist/components/ui/hash-chain.d.ts",
@@ -509,6 +519,11 @@
       "import": "./dist/lib/command-risk.js",
       "default": "./dist/lib/command-risk.js"
     },
+    "./lib/file-icons": {
+      "types": "./dist/lib/file-icons.d.ts",
+      "import": "./dist/lib/file-icons.js",
+      "default": "./dist/lib/file-icons.js"
+    },
     "./lib/file-kind": {
       "types": "./dist/lib/file-kind.d.ts",
       "import": "./dist/lib/file-kind.js",
@@ -563,6 +578,11 @@
       "types": "./dist/lib/shell-meta.d.ts",
       "import": "./dist/lib/shell-meta.js",
       "default": "./dist/lib/shell-meta.js"
+    },
+    "./lib/syntax": {
+      "types": "./dist/lib/syntax.d.ts",
+      "import": "./dist/lib/syntax.js",
+      "default": "./dist/lib/syntax.js"
     },
     "./lib/tab-order": {
       "types": "./dist/lib/tab-order.d.ts",

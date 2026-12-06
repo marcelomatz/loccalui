@@ -3,7 +3,9 @@
 import * as React from "react"
 import { ArchiveIcon, BracesIcon, ChevronRightIcon, DatabaseIcon, FileCogIcon, FileIcon, FileTextIcon, FolderIcon, FolderOpenIcon, ImageIcon, LockIcon, TerminalSquareIcon as SquareTerminalIcon, BinaryIcon } from "@/components/ui/icons"
 import { cn } from "@/lib/utils"
+import { FileTypeIcon } from "@/components/ui/file-type-icon"
 import { fileKind, type FileKind, type GitStatus } from "@/lib/file-kind"
+import { fileIconFor } from "@/lib/file-icons"
 
 type FileNode = {
   /** Caminho completo; serve de id. */
@@ -155,6 +157,7 @@ function FileTreeRow({
   const isOpen = node.isDir && open.has(node.path)
   const selected = selectedPath === node.path
   const Icon = node.isDir ? (isOpen ? FolderOpenIcon : FolderIcon) : kindIcon[fileKind(node.name)]
+  const typed = !node.isDir && fileIconFor(node.name) !== undefined
   const actions = renderActions?.(node)
 
   return (
@@ -197,7 +200,7 @@ function FileTreeRow({
               isOpen && "rotate-90"
             )}
           />
-          <Icon className={cn("size-4 shrink-0", node.isDir && "text-brand")} />
+          {typed ? <FileTypeIcon name={node.name} className="size-4" /> : <Icon className={cn("size-4 shrink-0", node.isDir && "text-brand")} />}
           <span className={cn("truncate", node.gitStatus && statusTone[node.gitStatus])}>{node.name}</span>
         </button>
         {node.sizeLabel ? (
