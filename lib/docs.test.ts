@@ -26,7 +26,8 @@ function walk(dir: string, out: string[] = []): string[] {
 // ---- rotas do App Router
 const routes = walk("app").filter((f) => f.endsWith("/page.tsx")).map((f) => f.replace(/^app/, "").replace(/\/page\.tsx$/, "") || "/")
 const routeRe = routes.map((r) => ({ route: r, re: new RegExp("^" + r.replace(/\[[^\]]+\]/g, "[^/]+").replace(/\//g, "\\/") + "$") }))
-const matchRoute = (href: string) => routeRe.find((r) => r.re.test(href))
+// Rotas estaticas vencem as dinamicas (como no Next); a ordem do readdir difere entre Windows e Linux.
+const matchRoute = (href: string) => routeRe.filter((r) => r.re.test(href)).sort((a, b) => (a.route.match(/\[/g)?.length ?? 0) - (b.route.match(/\[/g)?.length ?? 0))[0]
 
 /** Valida parametros dinamicos conhecidos (slug de componente, framework, documento, modelo). */
 function dynamicParamOk(href: string): boolean {
