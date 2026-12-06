@@ -19,6 +19,8 @@ type CodeViewProps = {
   startLine?: number
   /** Linhas a destacar (1-based, relativas a `startLine`). */
   highlightLines?: number[]
+  /** Rola ate esta linha (numero exibido, ja considerando `startLine`) e a destaca. */
+  scrollToLine?: number
   /** Altura de cada linha em px (usada na virtualizacao; padrao 20). */
   lineHeight?: number
   className?: string
@@ -31,10 +33,10 @@ const OVERSCAN = 40
  * Visualizador de codigo com realce de sintaxe proprio (sem dependencias) e numeracao.
  * Sem quebra de linha, so as linhas visiveis entram no DOM, entao arquivos com dezenas de milhares de linhas rolam suave.
  */
-function CodeView({ code, language, fileName, lineNumbers = true, wrap = false, startLine = 1, highlightLines, lineHeight = 20, className, ...props }: CodeViewProps) {
+function CodeView({ code, language, fileName, lineNumbers = true, wrap = false, startLine = 1, highlightLines, scrollToLine, lineHeight = 20, className, ...props }: CodeViewProps) {
   const lang = language ?? (fileName ? languageForFile(fileName) : "plaintext")
   const lines = React.useMemo(() => tokenizeLinesOf(code, lang), [code, lang])
-  const marked = React.useMemo(() => new Set(highlightLines ?? []), [highlightLines])
+  const marked = React.useMemo(() => new Set([...(highlightLines ?? []), ...(scrollToLine ? [scrollToLine - startLine + 1] : [])]), [highlightLines, scrollToLine, startLine])
   const ref = React.useRef<HTMLDivElement>(null)
   const [range, setRange] = React.useState({ from: 0, to: 120 })
   const virtual = !wrap && lines.length > 400
@@ -55,6 +57,20 @@ function CodeView({ code, language, fileName, lineNumbers = true, wrap = false, 
     ro.observe(el)
     return () => ro.disconnect()
   }, [update, virtual])
+
+  // Rola ate a linha pedida (centralizada): por conta propria quando virtualizado, pela linha real quando nao.
+  React.useEffect(() => {
+    const el = ref.current
+    if (!el || !scrollToLine) return
+    const idx = scrollToLine - startLine
+    if (idx < 0 || idx >= lines.length) return
+    if (virtual) {
+      el.scrollTop = Math.max(0, idx * lineHeight - el.clientHeight / 3)
+      update()
+    } else {
+      el.querySelector(`[data-line="${scrollToLine}"]`)?.scrollIntoView({ block: "center" })
+    }
+  }, [scrollToLine, startLine, lines, virtual, lineHeight, update])
 
   const gutter = String(startLine + lines.length - 1).length
   const from = virtual ? range.from : 0

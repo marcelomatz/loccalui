@@ -2153,6 +2153,11 @@
               "optional": true,
               "since": "0.3.0"
             },
+            "scrollToLine": {
+              "type": "number | undefined",
+              "optional": true,
+              "since": "0.3.0"
+            },
             "startLine": {
               "type": "number | undefined",
               "optional": true,
