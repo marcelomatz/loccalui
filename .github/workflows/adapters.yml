@@ -1,0 +1,23 @@
+name: adapters
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  adapters:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      # Dependencias de desenvolvimento dos adaptadores (vitest, vue, svelte, vite) ficam em packages/;
+      # o Angular tem toolchain propria em packages/angular.
+      - run: npm ci
+      - run: npm ci --prefix packages
+      - run: npm ci --prefix packages/angular
+      # @loccal/core resolve para o codigo do repositorio, como no desenvolvimento local.
+      - run: mkdir -p packages/node_modules/@loccal && ln -sfn ../../core packages/node_modules/@loccal/core
+      - run: npm run build --prefix packages/core
+      - run: node packages/ui/scripts/build-wc.mjs
+      - run: npm run test:packages
