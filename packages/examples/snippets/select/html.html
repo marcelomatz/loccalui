@@ -1,0 +1,11 @@
+<script type="module">
+  import "@loccal/ui/wc/select"
+  const select = document.querySelector("loccal-select")
+  select.addEventListener("loccal-value-change", (e) => console.log("shell:", e.detail.value))
+</script>
+
+<loccal-select name="shell" placeholder="Shell">
+  <option value="pwsh">PowerShell</option>
+  <option value="bash">Bash</option>
+  <option value="zsh">Zsh</option>
+</loccal-select>

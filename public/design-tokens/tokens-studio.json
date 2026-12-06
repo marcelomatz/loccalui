@@ -1,0 +1,1011 @@
+{
+  "$metadata": {
+    "tokenSetOrder": [
+      "core",
+      "light",
+      "dark",
+      "hc-light",
+      "hc-dark"
+    ]
+  },
+  "core": {
+    "radius": {
+      "base": {
+        "$type": "dimension",
+        "$value": "0.625rem",
+        "$description": "Raio de referencia; sm/md/lg/xl derivam dele."
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "calc(var(--radius) * 0.6)"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "calc(var(--radius) * 0.8)"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "var(--radius)"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "calc(var(--radius) * 1.4)"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "calc(var(--radius) * 1.8)"
+      },
+      "full": {
+        "$type": "dimension",
+        "$value": "9999px"
+      }
+    },
+    "font": {
+      "family": {
+        "sans": {
+          "$type": "fontFamilies",
+          "$value": "var(--font-geist), 'Geist', ui-sans-serif, system-ui, 'Segoe UI', 'Cantarell', 'Noto Sans', 'Ubuntu', sans-serif"
+        },
+        "mono": {
+          "$type": "fontFamilies",
+          "$value": "var(--font-geist-mono), 'Geist Mono', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace"
+        }
+      },
+      "weight": {
+        "regular": {
+          "$type": "fontWeights",
+          "$value": "400"
+        },
+        "medium": {
+          "$type": "fontWeights",
+          "$value": "500"
+        },
+        "semibold": {
+          "$type": "fontWeights",
+          "$value": "600"
+        }
+      },
+      "size": {
+        "2xs": {
+          "$type": "dimension",
+          "$value": "0.6875rem",
+          "$description": "11px: legendas de StatusBar e kbd"
+        },
+        "xs": {
+          "$type": "dimension",
+          "$value": "0.75rem",
+          "$description": "12px: rotulos densos, metadados"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "0.8125rem",
+          "$description": "13px: corpo desktop compacto"
+        },
+        "base": {
+          "$type": "dimension",
+          "$value": "0.875rem",
+          "$description": "14px: corpo web e controles"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "1rem",
+          "$description": "16px: texto longo"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "1.125rem"
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "1.25rem"
+        },
+        "2xl": {
+          "$type": "dimension",
+          "$value": "1.5rem"
+        },
+        "3xl": {
+          "$type": "dimension",
+          "$value": "1.875rem"
+        },
+        "4xl": {
+          "$type": "dimension",
+          "$value": "2.25rem"
+        }
+      },
+      "leading": {
+        "tight": {
+          "$type": "number",
+          "$value": "1.2"
+        },
+        "snug": {
+          "$type": "number",
+          "$value": "1.35"
+        },
+        "normal": {
+          "$type": "number",
+          "$value": "1.5"
+        },
+        "relaxed": {
+          "$type": "number",
+          "$value": "1.65"
+        }
+      },
+      "tracking": {
+        "tight": {
+          "$type": "dimension",
+          "$value": "-0.02em"
+        },
+        "normal": {
+          "$type": "dimension",
+          "$value": "0em"
+        },
+        "wide": {
+          "$type": "dimension",
+          "$value": "0.04em"
+        }
+      }
+    },
+    "space": {
+      "0": {
+        "$type": "dimension",
+        "$value": "0px"
+      },
+      "1": {
+        "$type": "dimension",
+        "$value": "4px"
+      },
+      "2": {
+        "$type": "dimension",
+        "$value": "8px"
+      },
+      "3": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "4": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "5": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "6": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "8": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "10": {
+        "$type": "dimension",
+        "$value": "40px"
+      },
+      "12": {
+        "$type": "dimension",
+        "$value": "48px"
+      },
+      "16": {
+        "$type": "dimension",
+        "$value": "64px"
+      },
+      "0_5": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "1_5": {
+        "$type": "dimension",
+        "$value": "6px"
+      }
+    },
+    "border": {
+      "width": {
+        "hairline": {
+          "$type": "dimension",
+          "$value": "1px"
+        },
+        "focus": {
+          "$type": "dimension",
+          "$value": "2px"
+        },
+        "strong": {
+          "$type": "dimension",
+          "$value": "2px"
+        }
+      }
+    },
+    "motion": {
+      "duration": {
+        "instant": {
+          "$type": "other",
+          "$value": "0ms"
+        },
+        "fast": {
+          "$type": "other",
+          "$value": "100ms",
+          "$description": "Hover, foco, toggles"
+        },
+        "base": {
+          "$type": "other",
+          "$value": "160ms",
+          "$description": "Abrir/fechar popovers e menus"
+        },
+        "slow": {
+          "$type": "other",
+          "$value": "240ms",
+          "$description": "Dialogos, drawers, acordeoes"
+        },
+        "slower": {
+          "$type": "other",
+          "$value": "360ms",
+          "$description": "Transicoes de pagina; use com moderacao"
+        }
+      }
+    },
+    "z": {
+      "base": {
+        "$type": "number",
+        "$value": "0"
+      },
+      "sticky": {
+        "$type": "number",
+        "$value": "10",
+        "$description": "Cabecalhos de tabela, barras fixas"
+      },
+      "titlebar": {
+        "$type": "number",
+        "$value": "20"
+      },
+      "dropdown": {
+        "$type": "number",
+        "$value": "30"
+      },
+      "overlay": {
+        "$type": "number",
+        "$value": "40",
+        "$description": "Scrim de dialogos e drawers"
+      },
+      "modal": {
+        "$type": "number",
+        "$value": "50"
+      },
+      "popover": {
+        "$type": "number",
+        "$value": "60"
+      },
+      "toast": {
+        "$type": "number",
+        "$value": "70"
+      },
+      "tooltip": {
+        "$type": "number",
+        "$value": "80"
+      },
+      "omni": {
+        "$type": "number",
+        "$value": "90",
+        "$description": "OmniCommand, sempre acima de tudo, exceto bloqueio do SO"
+      }
+    },
+    "breakpoint": {
+      "sm": {
+        "$type": "dimension",
+        "$value": "640px"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "768px"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "1024px"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "1280px"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "1536px"
+      }
+    },
+    "density": {
+      "titlebar": {
+        "$type": "dimension",
+        "$value": "38px"
+      },
+      "ribbon": {
+        "$type": "dimension",
+        "$value": "44px"
+      },
+      "statusbar": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "control-compact": {
+        "$type": "dimension",
+        "$value": "28px"
+      },
+      "control-default": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "control-comfortable": {
+        "$type": "dimension",
+        "$value": "40px"
+      },
+      "row-compact": {
+        "$type": "dimension",
+        "$value": "28px"
+      },
+      "row-comfortable": {
+        "$type": "dimension",
+        "$value": "40px"
+      },
+      "hit-target-min": {
+        "$type": "dimension",
+        "$value": "24px",
+        "$description": "Alvo minimo WCAG 2.2 (2.5.8)"
+      }
+    }
+  },
+  "light": {
+    "color": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#f6f7f8"
+      },
+      "background": {
+        "$type": "color",
+        "$value": "#fbfcfd"
+      },
+      "foreground": {
+        "$type": "color",
+        "$value": "#14161a"
+      },
+      "card": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "card-foreground": {
+        "$type": "color",
+        "$value": "#14161a"
+      },
+      "popover": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "popover-foreground": {
+        "$type": "color",
+        "$value": "#14161a"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "#16181c"
+      },
+      "primary-foreground": {
+        "$type": "color",
+        "$value": "#f9fafb"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#f1f2f4"
+      },
+      "secondary-foreground": {
+        "$type": "color",
+        "$value": "#16181c"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "#f1f2f4"
+      },
+      "muted-foreground": {
+        "$type": "color",
+        "$value": "#5f636a"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#edeff2"
+      },
+      "accent-foreground": {
+        "$type": "color",
+        "$value": "#16181c"
+      },
+      "destructive": {
+        "$type": "color",
+        "$value": "#cc3336"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "#348757"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "#cb882e"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#e0e2e5"
+      },
+      "input": {
+        "$type": "color",
+        "$value": "#dcdee1"
+      },
+      "hairline": {
+        "$type": "color",
+        "$value": "#13161b17"
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "#ffffffe6"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "#ad7227"
+      },
+      "brand-foreground": {
+        "$type": "color",
+        "$value": "#fffbf4"
+      },
+      "ring": {
+        "$type": "color",
+        "$value": "#ad7227"
+      },
+      "chart-1": {
+        "$type": "color",
+        "$value": "#ad7227"
+      },
+      "chart-2": {
+        "$type": "color",
+        "$value": "#4a4d53"
+      },
+      "chart-3": {
+        "$type": "color",
+        "$value": "#7d8086"
+      },
+      "chart-4": {
+        "$type": "color",
+        "$value": "#abaeb3"
+      },
+      "chart-5": {
+        "$type": "color",
+        "$value": "#cfd1d5"
+      },
+      "sidebar": {
+        "$type": "color",
+        "$value": "#f8f8fa"
+      },
+      "sidebar-foreground": {
+        "$type": "color",
+        "$value": "#14161a"
+      },
+      "sidebar-primary": {
+        "$type": "color",
+        "$value": "#16181c"
+      },
+      "sidebar-primary-foreground": {
+        "$type": "color",
+        "$value": "#f9fafb"
+      },
+      "sidebar-accent": {
+        "$type": "color",
+        "$value": "#edeef1"
+      },
+      "sidebar-accent-foreground": {
+        "$type": "color",
+        "$value": "#16181c"
+      },
+      "sidebar-border": {
+        "$type": "color",
+        "$value": "#e1e3e6"
+      },
+      "sidebar-ring": {
+        "$type": "color",
+        "$value": "#ad7227"
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#07080a"
+      },
+      "background": {
+        "$type": "color",
+        "$value": "#0b0c0e"
+      },
+      "foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "card": {
+        "$type": "color",
+        "$value": "#111214"
+      },
+      "card-foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "popover": {
+        "$type": "color",
+        "$value": "#151618"
+      },
+      "popover-foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "primary-foreground": {
+        "$type": "color",
+        "$value": "#0e0f12"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#1c1e21"
+      },
+      "secondary-foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "#191b1d"
+      },
+      "muted-foreground": {
+        "$type": "color",
+        "$value": "#95989f"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#202225"
+      },
+      "accent-foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "destructive": {
+        "$type": "color",
+        "$value": "#ef6663"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "#66c189"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "#e8b45e"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#ffffff14"
+      },
+      "input": {
+        "$type": "color",
+        "$value": "#ffffff1c"
+      },
+      "hairline": {
+        "$type": "color",
+        "$value": "#ffffff12"
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "#ffffff0e"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "#e3b56d"
+      },
+      "brand-foreground": {
+        "$type": "color",
+        "$value": "#1f1306"
+      },
+      "ring": {
+        "$type": "color",
+        "$value": "#e3b56d"
+      },
+      "chart-1": {
+        "$type": "color",
+        "$value": "#e3b56d"
+      },
+      "chart-2": {
+        "$type": "color",
+        "$value": "#c2c4c8"
+      },
+      "chart-3": {
+        "$type": "color",
+        "$value": "#83868b"
+      },
+      "chart-4": {
+        "$type": "color",
+        "$value": "#53555a"
+      },
+      "chart-5": {
+        "$type": "color",
+        "$value": "#343539"
+      },
+      "sidebar": {
+        "$type": "color",
+        "$value": "#0d0e10"
+      },
+      "sidebar-foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "sidebar-primary": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "sidebar-primary-foreground": {
+        "$type": "color",
+        "$value": "#0e0f12"
+      },
+      "sidebar-accent": {
+        "$type": "color",
+        "$value": "#1b1d20"
+      },
+      "sidebar-accent-foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "sidebar-border": {
+        "$type": "color",
+        "$value": "#ffffff12"
+      },
+      "sidebar-ring": {
+        "$type": "color",
+        "$value": "#e3b56d"
+      }
+    }
+  },
+  "hc-light": {
+    "color": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#f6f7f8"
+      },
+      "background": {
+        "$type": "color",
+        "$value": "#fbfcfd"
+      },
+      "foreground": {
+        "$type": "color",
+        "$value": "#050607"
+      },
+      "card": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "card-foreground": {
+        "$type": "color",
+        "$value": "#050607"
+      },
+      "popover": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "popover-foreground": {
+        "$type": "color",
+        "$value": "#050607"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "#16181c"
+      },
+      "primary-foreground": {
+        "$type": "color",
+        "$value": "#f9fafb"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#f1f2f4"
+      },
+      "secondary-foreground": {
+        "$type": "color",
+        "$value": "#16181c"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "#f1f2f4"
+      },
+      "muted-foreground": {
+        "$type": "color",
+        "$value": "#3f4349"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#edeff2"
+      },
+      "accent-foreground": {
+        "$type": "color",
+        "$value": "#16181c"
+      },
+      "destructive": {
+        "$type": "color",
+        "$value": "#a50013"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "#00582c"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "#784900"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#52555b"
+      },
+      "input": {
+        "$type": "color",
+        "$value": "#45484d"
+      },
+      "hairline": {
+        "$type": "color",
+        "$value": "#13161b80"
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "#ffffffe6"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "#763c00"
+      },
+      "brand-foreground": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "ring": {
+        "$type": "color",
+        "$value": "#763c00"
+      },
+      "chart-1": {
+        "$type": "color",
+        "$value": "#763c00"
+      },
+      "chart-2": {
+        "$type": "color",
+        "$value": "#4a4d53"
+      },
+      "chart-3": {
+        "$type": "color",
+        "$value": "#7d8086"
+      },
+      "chart-4": {
+        "$type": "color",
+        "$value": "#abaeb3"
+      },
+      "chart-5": {
+        "$type": "color",
+        "$value": "#cfd1d5"
+      },
+      "sidebar": {
+        "$type": "color",
+        "$value": "#f8f8fa"
+      },
+      "sidebar-foreground": {
+        "$type": "color",
+        "$value": "#14161a"
+      },
+      "sidebar-primary": {
+        "$type": "color",
+        "$value": "#16181c"
+      },
+      "sidebar-primary-foreground": {
+        "$type": "color",
+        "$value": "#f9fafb"
+      },
+      "sidebar-accent": {
+        "$type": "color",
+        "$value": "#edeef1"
+      },
+      "sidebar-accent-foreground": {
+        "$type": "color",
+        "$value": "#16181c"
+      },
+      "sidebar-border": {
+        "$type": "color",
+        "$value": "#e1e3e6"
+      },
+      "sidebar-ring": {
+        "$type": "color",
+        "$value": "#763c00"
+      }
+    }
+  },
+  "hc-dark": {
+    "color": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#07080a"
+      },
+      "background": {
+        "$type": "color",
+        "$value": "#0b0c0e"
+      },
+      "foreground": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "card": {
+        "$type": "color",
+        "$value": "#111214"
+      },
+      "card-foreground": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "popover": {
+        "$type": "color",
+        "$value": "#151618"
+      },
+      "popover-foreground": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "primary-foreground": {
+        "$type": "color",
+        "$value": "#0e0f12"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#1c1e21"
+      },
+      "secondary-foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "#191b1d"
+      },
+      "muted-foreground": {
+        "$type": "color",
+        "$value": "#c7cbd0"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#202225"
+      },
+      "accent-foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "destructive": {
+        "$type": "color",
+        "$value": "#ff948e"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "#83e7a8"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "#ffce78"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#acaeb1"
+      },
+      "input": {
+        "$type": "color",
+        "$value": "#b5b7bb"
+      },
+      "hairline": {
+        "$type": "color",
+        "$value": "#ffffff66"
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "#ffffff0e"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "#ffcf82"
+      },
+      "brand-foreground": {
+        "$type": "color",
+        "$value": "#0a0501"
+      },
+      "ring": {
+        "$type": "color",
+        "$value": "#ffcf82"
+      },
+      "chart-1": {
+        "$type": "color",
+        "$value": "#ffcf82"
+      },
+      "chart-2": {
+        "$type": "color",
+        "$value": "#c2c4c8"
+      },
+      "chart-3": {
+        "$type": "color",
+        "$value": "#83868b"
+      },
+      "chart-4": {
+        "$type": "color",
+        "$value": "#53555a"
+      },
+      "chart-5": {
+        "$type": "color",
+        "$value": "#343539"
+      },
+      "sidebar": {
+        "$type": "color",
+        "$value": "#0d0e10"
+      },
+      "sidebar-foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "sidebar-primary": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "sidebar-primary-foreground": {
+        "$type": "color",
+        "$value": "#0e0f12"
+      },
+      "sidebar-accent": {
+        "$type": "color",
+        "$value": "#1b1d20"
+      },
+      "sidebar-accent-foreground": {
+        "$type": "color",
+        "$value": "#eff0f2"
+      },
+      "sidebar-border": {
+        "$type": "color",
+        "$value": "#ffffff12"
+      },
+      "sidebar-ring": {
+        "$type": "color",
+        "$value": "#ffcf82"
+      }
+    }
+  },
+  "$themes": [
+    {
+      "id": "loccal-light",
+      "name": "Claro",
+      "selectedTokenSets": {
+        "core": "source",
+        "light": "enabled"
+      }
+    },
+    {
+      "id": "loccal-dark",
+      "name": "Escuro",
+      "selectedTokenSets": {
+        "core": "source",
+        "dark": "enabled"
+      }
+    },
+    {
+      "id": "loccal-hc-light",
+      "name": "Alto contraste claro",
+      "selectedTokenSets": {
+        "core": "source",
+        "hc-light": "enabled"
+      }
+    },
+    {
+      "id": "loccal-hc-dark",
+      "name": "Alto contraste escuro",
+      "selectedTokenSets": {
+        "core": "source",
+        "hc-dark": "enabled"
+      }
+    }
+  ]
+}

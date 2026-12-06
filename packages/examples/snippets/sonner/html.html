@@ -1,0 +1,8 @@
+<script type="module">
+  import "@loccal/ui/wc/toaster"
+  import "@loccal/ui/wc/button"
+  document.getElementById("save").addEventListener("click", () => document.querySelector("loccal-toaster").toast("Alteracoes salvas", { type: "success", description: "Projeto atualizado." }))
+</script>
+
+<loccal-toaster position="bottom-right"></loccal-toaster>
+<loccal-button id="save" variant="outline">Salvar</loccal-button>

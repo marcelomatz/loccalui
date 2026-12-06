@@ -1,0 +1,32 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies (qualquer node_modules: raiz, packages/, packages/angular/)
+node_modules/
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+# Artefatos de build dos pacotes e exemplos
+/packages/*/dist
+/packages/examples/*/dist
+/packages/ui/dist-wc
+/packages/ui/dist-cdn

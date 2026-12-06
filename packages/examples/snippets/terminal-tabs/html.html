@@ -1,0 +1,11 @@
+<script type="module">
+  import "@loccal/ui/wc/terminal-tabs"
+  const tabs = document.querySelector("loccal-terminal-tabs")
+  tabs.tabs = [
+    { id: "1", title: "pwsh" },
+    { id: "2", title: "bash" },
+  ]
+  tabs.addEventListener("loccal-new", () => console.log("nova aba"))
+</script>
+
+<loccal-terminal-tabs active-id="1"></loccal-terminal-tabs>

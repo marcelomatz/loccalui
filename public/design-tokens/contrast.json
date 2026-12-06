@@ -1,0 +1,2054 @@
+[
+  {
+    "theme": "light",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 17.59,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 16.84,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.97,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 15.87,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 15.4,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 17.09,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 5.83,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 6,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 5.37,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 3.93,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "light",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 4.98,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 4.29,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "light",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 2.87,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "light",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 3.93,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 4.05,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "light",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 1.31,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "light",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 1.26,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "dark",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 17.14,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 17.56,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 16.41,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 15.88,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.77,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 14.62,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 14.03,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 16.9,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 6.79,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 6.49,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 6.01,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 9.62,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 6.28,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 8.91,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 10.33,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 10.36,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 9.91,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 3.04,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "dark",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 2.48,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "hc-light",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 19.72,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 18.89,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 20.3,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 20.3,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.97,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 15.87,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 15.4,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 17.09,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 9.73,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 10.01,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 8.96,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 8.67,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 7.8,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 8.39,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 7.39,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 8.42,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 8.67,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 8.95,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "hc-light",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 7.23,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 19.54,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 20.01,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 18.71,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.77,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 14.62,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 14.03,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 16.9,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 11.97,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 11.45,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 10.6,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 14,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 9.2,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 12.98,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 13.32,
+    "min": 7,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 13.47,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 12.89,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 9.76,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "hc-dark",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 8.78,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 17.59,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 16.84,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.97,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 15.87,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 15.4,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 17.09,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 5.83,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 6,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 5.37,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 5.32,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 4.98,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 4.29,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 2.87,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 5.4,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 5.56,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 1.31,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "cobalt-light",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 1.26,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 17.14,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 17.56,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 16.41,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 15.88,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.77,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 14.62,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 14.03,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 16.9,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 6.79,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 6.49,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 6.01,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 9.62,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 6.28,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 8.91,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 10.33,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 10.36,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 9.91,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 3.04,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "cobalt-dark",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 2.48,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "sage-light",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 17.59,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 16.84,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.97,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 15.87,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 15.4,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 17.09,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 5.83,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 6,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 5.37,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 5.09,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 4.98,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 4.29,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "sage-light",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 2.87,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "sage-light",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 5.15,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 5.3,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "sage-light",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 1.31,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "sage-light",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 1.26,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 17.14,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 17.56,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 16.41,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 15.88,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.77,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 14.62,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 14.03,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 16.9,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 6.79,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 6.49,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 6.01,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 8.64,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 6.28,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 8.91,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 10.33,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 9.4,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 9,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 3.04,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "sage-dark",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 2.48,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 17.59,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 16.84,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.97,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 15.87,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 15.4,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 17.09,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 5.83,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 6,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 5.37,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 7.26,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 4.98,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 4.29,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 2.87,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 7.42,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 7.63,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 1.31,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "oxblood-light",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 1.26,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 17.14,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 17.56,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 16.41,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 15.88,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.77,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 14.62,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 14.03,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 16.9,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 6.79,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 6.49,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 6.01,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 6.99,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 6.28,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 8.91,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 10.33,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 7.48,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 7.16,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 3.04,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "oxblood-dark",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 2.48,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 17.59,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 16.84,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 18.1,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.97,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 15.87,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 15.4,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 17.09,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 5.83,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 6,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 5.37,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 9.59,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 4.98,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 4.29,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 2.87,
+    "min": 4.5,
+    "pass": false
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 9.73,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 10.01,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 1.31,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "graphite-light",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 1.26,
+    "min": 3,
+    "pass": false
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 17.14,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "foreground",
+    "bg": "canvas",
+    "kind": "text",
+    "ratio": 17.56,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "card-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 16.41,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "popover-foreground",
+    "bg": "popover",
+    "kind": "text",
+    "ratio": 15.88,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "primary-foreground",
+    "bg": "primary",
+    "kind": "text",
+    "ratio": 16.77,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "secondary-foreground",
+    "bg": "secondary",
+    "kind": "text",
+    "ratio": 14.62,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "accent-foreground",
+    "bg": "accent",
+    "kind": "text",
+    "ratio": 14.03,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "sidebar-foreground",
+    "bg": "sidebar",
+    "kind": "text",
+    "ratio": 16.9,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "muted-foreground",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 6.79,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "muted-foreground",
+    "bg": "card",
+    "kind": "text",
+    "ratio": 6.49,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "muted-foreground",
+    "bg": "muted",
+    "kind": "text",
+    "ratio": 6.01,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "brand-foreground",
+    "bg": "brand",
+    "kind": "text",
+    "ratio": 12.49,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "destructive",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 6.28,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "success",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 8.91,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "warning",
+    "bg": "background",
+    "kind": "text",
+    "ratio": 10.33,
+    "min": 4.5,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "ring",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 12.77,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "ring",
+    "bg": "card",
+    "kind": "ui",
+    "ratio": 12.22,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "input",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 3.04,
+    "min": 3,
+    "pass": true
+  },
+  {
+    "theme": "graphite-dark",
+    "fg": "border",
+    "bg": "background",
+    "kind": "ui",
+    "ratio": 2.48,
+    "min": 3,
+    "pass": false
+  }
+]

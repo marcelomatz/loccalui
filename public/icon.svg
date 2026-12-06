@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Loccal UI</title>
+  <style>
+    .bg { fill: #0b0b0c; }
+    .fg { stroke: #fafafa; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #fafafa; }
+      .fg { stroke: #0b0b0c; }
+    }
+  </style>
+  <rect class="bg" width="64" height="64" rx="14" />
+  <g class="fg" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(1 0)">
+    <path d="M10 18V44H21" />
+    <path d="M29 18V36a7 7 0 0 0 14 0V18" />
+    <path d="M52 18V44" />
+  </g>
+</svg>

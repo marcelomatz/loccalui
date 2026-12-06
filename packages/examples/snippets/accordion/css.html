@@ -1,0 +1,11 @@
+<!-- So CSS: use `@loccal/ui/wc/styles.css` e o markup abaixo, sem JavaScript. O estado vem dos atributos; para alternar ao clicar use o custom element. -->
+<div data-slot="accordion" data-type="single">
+  <div data-slot="accordion-item" data-state="open">
+    <button data-slot="accordion-trigger" type="button" aria-expanded="true">Instalação</button>
+    <div data-slot="accordion-content" role="region">Rode npm install.</div>
+  </div>
+  <div data-slot="accordion-item" data-state="closed">
+    <button data-slot="accordion-trigger" type="button" aria-expanded="false">Uso</button>
+    <div data-slot="accordion-content" role="region" hidden>Importe o componente.</div>
+  </div>
+</div>

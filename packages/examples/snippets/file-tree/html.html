@@ -1,0 +1,13 @@
+<script type="module">
+  import "@loccal/ui/wc/file-tree"
+  const tree = document.querySelector("loccal-file-tree")
+  tree.nodes = [
+    { path: "src", name: "src", isDir: true, children: [{ path: "src/main.ts", name: "main.ts", isDir: false, sizeLabel: "2 KB", gitStatus: "modified" }, { path: "src/app.css", name: "app.css", isDir: false }] },
+    { path: "node_modules", name: "node_modules", isDir: true },
+    { path: "README.md", name: "README.md", isDir: false },
+  ]
+  tree.addEventListener("loccal-open", (e) => console.log("abrir", e.detail.node.path))
+  tree.addEventListener("loccal-expand", (e) => console.log("carregar", e.detail.node.path)) // pasta sem children
+</script>
+
+<loccal-file-tree expanded="src" aria-label="Arquivos"></loccal-file-tree>

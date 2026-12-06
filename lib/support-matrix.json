@@ -1,0 +1,1235 @@
+{
+  "total": 90,
+  "targets": [
+    "vanilla",
+    "css",
+    "react",
+    "next",
+    "vue",
+    "svelte",
+    "angular"
+  ],
+  "summary": {
+    "vanilla": {
+      "full": 76,
+      "partial": 14,
+      "absent": 0
+    },
+    "css": {
+      "full": 54,
+      "partial": 34,
+      "absent": 2
+    },
+    "react": {
+      "full": 73,
+      "partial": 17,
+      "absent": 0
+    },
+    "next": {
+      "full": 73,
+      "partial": 17,
+      "absent": 0
+    },
+    "vue": {
+      "full": 76,
+      "partial": 14,
+      "absent": 0
+    },
+    "svelte": {
+      "full": 76,
+      "partial": 14,
+      "absent": 0
+    },
+    "angular": {
+      "full": 76,
+      "partial": 14,
+      "absent": 0
+    }
+  },
+  "components": {
+    "button": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "dark"
+      ]
+    },
+    "button-group": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "has",
+        "is"
+      ]
+    },
+    "toggle-group": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "toggle": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "dark"
+      ]
+    },
+    "kbd": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "dark"
+      ]
+    },
+    "split-button": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "field": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "has",
+        "container",
+        "textWrap",
+        "nth",
+        "is",
+        "dark"
+      ]
+    },
+    "label": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "input": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "dark"
+      ]
+    },
+    "input-group": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "has",
+        "dark"
+      ]
+    },
+    "textarea": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "fieldSizing",
+        "dark"
+      ]
+    },
+    "select": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "keyframes",
+        "is",
+        "dark"
+      ]
+    },
+    "checkbox": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "has",
+        "dark",
+        "grid"
+      ]
+    },
+    "radio-group": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "has",
+        "aspect",
+        "dark",
+        "grid"
+      ]
+    },
+    "switch": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "has",
+        "dark"
+      ]
+    },
+    "slider": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": []
+    },
+    "input-otp": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "keyframes",
+        "dark"
+      ]
+    },
+    "number-field": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "dark",
+        "tabular",
+        "grid"
+      ]
+    },
+    "calendar": {
+      "vanilla": "partial",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [
+        "aspect",
+        "nth",
+        "dark"
+      ],
+      "note": "Um mes por vez, modos single/multiple/range, teclado (setas, Home/End, PageUp/PageDown), limites min/max, datas desabilitadas e idioma via Intl. Faltam menus de mes/ano no cabecalho, numeros de semana e varios meses lado a lado, que existem no React (react-day-picker)."
+    },
+    "dropzone": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "table": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "chart": {
+      "vanilla": "partial",
+      "css": "absent",
+      "react": "full",
+      "next": "full",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [
+        "aspect",
+        "dark",
+        "tabular",
+        "grid"
+      ],
+      "note": "Sem versao vanilla: depende de recharts (React). Um motor de graficos em SVG sem biblioteca e um projeto a parte (ARQUITETURA-VANILLA, secao 10); por ora so React."
+    },
+    "stat": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": []
+    },
+    "badge": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "dark"
+      ]
+    },
+    "avatar": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "aspect",
+        "is",
+        "dark"
+      ]
+    },
+    "tree-view": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "data-table": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "backdrop",
+        "tabular",
+        "sticky",
+        "grid"
+      ]
+    },
+    "timeline": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": []
+    },
+    "accordion": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "keyframes",
+        "is"
+      ]
+    },
+    "alert": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "has",
+        "textWrap",
+        "is",
+        "grid"
+      ]
+    },
+    "sonner": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "keyframes"
+      ]
+    },
+    "progress": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "tabular"
+      ]
+    },
+    "spinner": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "keyframes"
+      ]
+    },
+    "skeleton": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "keyframes"
+      ]
+    },
+    "empty": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "textWrap"
+      ]
+    },
+    "stepper": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": []
+    },
+    "tabs": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "dark"
+      ]
+    },
+    "breadcrumb": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": []
+    },
+    "pagination": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": []
+    },
+    "navigation-menu": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "keyframes",
+        "is"
+      ]
+    },
+    "command": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "is"
+      ]
+    },
+    "menubar": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "keyframes",
+        "dark"
+      ]
+    },
+    "dialog": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "backdrop",
+        "keyframes",
+        "supports",
+        "is",
+        "grid"
+      ]
+    },
+    "alert-dialog": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "backdrop",
+        "textWrap",
+        "keyframes",
+        "supports",
+        "is",
+        "grid"
+      ]
+    },
+    "sheet": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "backdrop",
+        "supports"
+      ]
+    },
+    "drawer": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "backdrop",
+        "textWrap",
+        "dvh",
+        "snap",
+        "supports"
+      ]
+    },
+    "popover": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "keyframes"
+      ]
+    },
+    "dropdown-menu": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "keyframes",
+        "dark"
+      ]
+    },
+    "context-menu": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "keyframes",
+        "dark"
+      ]
+    },
+    "tooltip": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "keyframes",
+        "is"
+      ]
+    },
+    "hover-card": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "keyframes"
+      ]
+    },
+    "card": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "has",
+        "container",
+        "is",
+        "grid"
+      ]
+    },
+    "resizable": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "scroll-area": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "collapsible": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "separator": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "window-frame": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "dark"
+      ]
+    },
+    "status-bar": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": []
+    },
+    "terminal-view": {
+      "vanilla": "partial",
+      "css": "absent",
+      "react": "full",
+      "next": "full",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [],
+      "note": "Sem versao vanilla: depende do emulador de terminal @xterm/xterm (biblioteca de terceiros, fora da regra de nao usar biblioteca de UI). Escrever um emulador VT proprio e um projeto a parte; por ora so React."
+    },
+    "terminal-tabs": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "scrollbar"
+      ]
+    },
+    "pane-tree": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [],
+      "note": "Versao estatica: divisoes e paineis aninhados com CSS. Sem arrastar divisores nem foco entre paineis, que existem so no React."
+    },
+    "shell-picker": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "history-palette": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "file-tree": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "command-block": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [],
+      "note": "Versao estatica: cabecalho, comando, saida e estado. Sem recolher, copiar nem acoes, que existem so no React."
+    },
+    "ai-panel": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [],
+      "note": "Versao estatica: cabecalho, mensagens (state=user|assistant), entrada e CSS. Sem envio, streaming nem markdown, que existem so no React."
+    },
+    "model-list": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [],
+      "note": "Versao estatica: itens com estado e CSS. Sem busca, selecao por teclado nem acoes, que existem so no React."
+    },
+    "connection-status": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "keyframes"
+      ]
+    },
+    "settings-layout": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [],
+      "note": "Versao estatica: navegacao, secoes e CSS. Sem selecao de secao ativa por rota nem rolagem sincronizada, que existem so no React."
+    },
+    "metric-grid": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "grid"
+      ]
+    },
+    "log-panel": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [
+        "tabular",
+        "grid"
+      ],
+      "note": "Versao estatica: marcacao, niveis e CSS. Faltam filtro por nivel e texto, destaque da busca, seguir o fim e limpar, que existem so no componente React."
+    },
+    "hash-chain": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "full",
+      "next": "full",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [
+        "grid"
+      ],
+      "note": "Versao estatica: lista de hashes com estado (state) e CSS. Sem verificacao nem copia, que existem so no React."
+    },
+    "locale-switch": {
+      "vanilla": "full",
+      "css": "partial",
+      "react": "full",
+      "next": "full",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "scrollable": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "scrollbar"
+      ]
+    },
+    "container": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "textWrap",
+        "sticky"
+      ]
+    },
+    "site-header": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [
+        "backdrop",
+        "sticky"
+      ],
+      "note": "Versao estatica: marca, links e acoes. Sem o menu em gaveta no mobile nem fechar ao navegar, que existem so no React."
+    },
+    "site-footer": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "grid"
+      ]
+    },
+    "hero": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "textWrap",
+        "grid"
+      ]
+    },
+    "feature-grid": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "grid"
+      ]
+    },
+    "pricing": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "grid"
+      ]
+    },
+    "cta": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "textWrap"
+      ]
+    },
+    "testimonials": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "textWrap",
+        "grid"
+      ]
+    },
+    "faq": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": []
+    },
+    "sidebar": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [],
+      "note": "Versao estatica: grupos, itens (state=active) e modo trilho por atributo. Sem alternar o trilho nem navegar por teclado entre itens, que existem so no React."
+    },
+    "docs-layout": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": [
+        "scrollbar",
+        "sticky"
+      ]
+    },
+    "app-shell": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": [
+        "scrollbar"
+      ]
+    },
+    "desktop-shell": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": true,
+      "features": []
+    },
+    "settings-page": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [
+        "sticky",
+        "grid"
+      ],
+      "note": "Versao estatica: secoes e barra de salvar. Sem estado de formulario sujo, validacao nem navegacao sincronizada, que existem so no React."
+    },
+    "auth-page": {
+      "vanilla": "partial",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "partial",
+      "svelte": "partial",
+      "angular": "partial",
+      "client": true,
+      "features": [
+        "grid"
+      ],
+      "note": "Versao estatica: cartao, titulo, formulario e rodape. Sem alternar entre entrar, criar conta e recuperar acesso, que existe so no React."
+    },
+    "status-page": {
+      "vanilla": "full",
+      "css": "full",
+      "react": "partial",
+      "next": "partial",
+      "vue": "full",
+      "svelte": "full",
+      "angular": "full",
+      "client": false,
+      "features": []
+    }
+  }
+}

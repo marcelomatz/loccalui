@@ -1,0 +1,9 @@
+<script type="module">
+  import "@loccal/ui/wc/navigation-menu"
+  document.querySelector("loccal-navigation-menu").items = [
+    { id: "docs", label: "Docs", links: [{ label: "Inicio", href: "/docs", description: "Primeiros passos" }, { label: "Componentes", href: "/docs/components" }] },
+    { id: "blog", label: "Blog", href: "/blog" },
+  ]
+</script>
+
+<loccal-navigation-menu aria-label="Principal"></loccal-navigation-menu>

@@ -1,0 +1,13 @@
+{
+  "name": "@loccal/examples",
+  "private": true,
+  "type": "module",
+  "description": "Demos dos 5 componentes (Button, Dialog, Select, Tabs, TerminalTabs/StatusBar) em HTML puro, React, Vue e Svelte. Fica em packages/ para usar o mesmo node_modules dos pacotes (uma so copia de vue, svelte e react).",
+  "scripts": {
+    "dev:html": "node ../node_modules/vite/bin/vite.js --config html/vite.config.ts",
+    "dev:react": "node ../node_modules/vite/bin/vite.js --config react/vite.config.ts",
+    "dev:vue": "node ../node_modules/vite/bin/vite.js --config vue/vite.config.ts",
+    "dev:svelte": "node ../node_modules/vite/bin/vite.js --config svelte/vite.config.ts",
+    "build": "node build-all.mjs"
+  }
+}

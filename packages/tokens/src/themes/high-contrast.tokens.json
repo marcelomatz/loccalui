@@ -1,0 +1,35 @@
+{
+  "$description": "Alto contraste: sobrescreve apenas o necessario sobre light/dark. Alvo AAA (7:1) para texto e 3:1 para bordas e foco.",
+  "light": {
+    "color": {
+      "foreground": { "$type": "color", "$value": "oklch(0.12 0.005 260)" },
+      "card-foreground": { "$type": "color", "$value": "oklch(0.12 0.005 260)" },
+      "popover-foreground": { "$type": "color", "$value": "oklch(0.12 0.005 260)" },
+      "muted-foreground": { "$type": "color", "$value": "oklch(0.38 0.012 260)" },
+      "border": { "$type": "color", "$value": "oklch(0.45 0.01 260)" },
+      "input": { "$type": "color", "$value": "oklch(0.4 0.01 260)" },
+      "hairline": { "$type": "color", "$value": "oklch(0.2 0.01 260 / 0.5)" },
+      "brand": { "$type": "color", "$value": "oklch(0.42 0.12 68)" },
+      "brand-foreground": { "$type": "color", "$value": "oklch(1 0 0)" },
+      "destructive": { "$type": "color", "$value": "oklch(0.45 0.19 25)" },
+      "success": { "$type": "color", "$value": "oklch(0.4 0.11 155)" },
+      "warning": { "$type": "color", "$value": "oklch(0.45 0.1 70)" }
+    }
+  },
+  "dark": {
+    "color": {
+      "foreground": { "$type": "color", "$value": "oklch(1 0 0)" },
+      "card-foreground": { "$type": "color", "$value": "oklch(1 0 0)" },
+      "popover-foreground": { "$type": "color", "$value": "oklch(1 0 0)" },
+      "muted-foreground": { "$type": "color", "$value": "oklch(0.84 0.008 260)" },
+      "border": { "$type": "color", "$value": "oklch(0.75 0.005 260)" },
+      "input": { "$type": "color", "$value": "oklch(0.78 0.005 260)" },
+      "hairline": { "$type": "color", "$value": "oklch(1 0 0 / 40%)" },
+      "brand": { "$type": "color", "$value": "oklch(0.88 0.11 78)" },
+      "brand-foreground": { "$type": "color", "$value": "oklch(0.12 0.02 70)" },
+      "destructive": { "$type": "color", "$value": "oklch(0.8 0.15 24)" },
+      "success": { "$type": "color", "$value": "oklch(0.85 0.13 155)" },
+      "warning": { "$type": "color", "$value": "oklch(0.88 0.12 78)" }
+    }
+  }
+}

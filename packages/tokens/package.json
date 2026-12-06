@@ -1,0 +1,27 @@
+{
+  "name": "@loccal/tokens",
+  "version": "0.1.0",
+  "description": "Loccal Tokens: design tokens (W3C Design Tokens) do Loccal UI, com build para CSS, TS, Tailwind e Figma.",
+  "license": "MIT",
+  "author": "Marcelo Matzembacher",
+  "keywords": [
+    "design-tokens",
+    "w3c",
+    "css"
+  ],
+  "private": true,
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist",
+    "src",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test test/*.test.mjs"
+  }
+}

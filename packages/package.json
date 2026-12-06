@@ -1,0 +1,20 @@
+{
+  "name": "@loccal/vanilla-dev",
+  "private": true,
+  "description": "Ferramentas de desenvolvimento dos pacotes vanilla (nao e publicado). Fica em packages/ para que node_modules seja resolvido por core, ui, react, vue, svelte. Tipos de React vem de node_modules da raiz (evita duas copias de @types/react no build do @loccal/ui).",
+  "type": "module",
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^6.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "esbuild": "^0.25.0",
+    "happy-dom": "^20.0.0",
+    "react": "^19",
+    "react-dom": "^19",
+    "svelte": "^5.0.0",
+    "typescript": "5.7.3",
+    "vite": "^7.0.0",
+    "vitest": "^3.2.0",
+    "vue": "^3.5.0"
+  }
+}

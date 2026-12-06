@@ -1,0 +1,52 @@
+import { test } from "node:test"
+import assert from "node:assert/strict"
+import { addDays, addMonths, createCalendar, getCalendarModel } from "../src/index.ts"
+
+test("calendar: aritmetica de datas ISO sem fuso", () => {
+  assert.equal(addDays("2026-12-31", 1), "2027-01-01")
+  assert.equal(addMonths("2026-01-31", 1), "2026-02-28")
+  assert.equal(addMonths("2026-01-15", -2), "2025-11-15")
+})
+test("calendar: grade do mes com semana iniciando no domingo ou na segunda", () => {
+  const c = createCalendar({ today: "2026-12-05", focus: "2026-12-05" })
+  const m = getCalendarModel(c.state, "pt-BR")
+  assert.equal(m.weeks.length, 5)
+  assert.equal(m.weeks[0]![0]!.date, "2026-11-29")
+  assert.ok(m.weeks[0]![0]!.outside)
+  assert.equal(m.weeks.flat().find((d) => d.today)!.date, "2026-12-05")
+  assert.match(m.title, /dezembro/i)
+  c.patch({ weekStart: 1 })
+  assert.equal(getCalendarModel(c.state, "pt-BR").weeks[0]![0]!.date, "2026-11-30")
+})
+test("calendar: single alterna, multiple acumula e range completa em dois cliques", () => {
+  const seen: unknown[] = []
+  const s = createCalendar({ today: "2026-12-05" }, { onChange: (v) => seen.push(v) })
+  s.send({ type: "PICK", date: "2026-12-10" })
+  s.send({ type: "PICK", date: "2026-12-10" })
+  assert.deepEqual(seen, ["2026-12-10", null])
+  const mu = createCalendar({ mode: "multiple", today: "2026-12-05" })
+  mu.send({ type: "PICK", date: "2026-12-12" })
+  mu.send({ type: "PICK", date: "2026-12-03" })
+  assert.deepEqual(mu.state.selected, ["2026-12-03", "2026-12-12"])
+  const r = createCalendar({ mode: "range", today: "2026-12-05" })
+  r.send({ type: "PICK", date: "2026-12-10" })
+  r.send({ type: "PICK", date: "2026-12-07" })
+  assert.deepEqual(r.state.range, { from: "2026-12-07", to: "2026-12-10" })
+  const cells = getCalendarModel(r.state, "en-US").weeks.flat()
+  assert.equal(cells.find((d) => d.date === "2026-12-08")!.rangeMiddle, true)
+  r.send({ type: "PICK", date: "2026-12-20" })
+  assert.deepEqual(r.state.range, { from: "2026-12-20" })
+})
+test("calendar: limites min/max e teclado mudam o mes", () => {
+  const c = createCalendar({ today: "2026-12-05", min: "2026-12-02", max: "2026-12-19" })
+  c.send({ type: "PICK", date: "2026-12-01" })
+  assert.equal(c.state.selected.length, 0)
+  c.send({ type: "MOVE", days: 30 })
+  assert.equal(c.state.focus, "2026-12-19")
+  c.send({ type: "EDGE", to: "week-start" })
+  assert.equal(c.state.focus, "2026-12-13")
+  const d = createCalendar({ today: "2026-12-05" })
+  d.send({ type: "MOVE", days: 30 })
+  assert.equal(d.state.month, 0)
+  assert.equal(d.state.year, 2027)
+})

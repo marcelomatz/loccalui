@@ -1,0 +1,84 @@
+{
+  "$description": "Acentos alternativos (data-brand)",
+  "brand": {
+    "cobalt": {
+      "light": {
+        "brand": {
+          "$type": "color",
+          "$value": "oklch(0.52 0.14 256)"
+        },
+        "brand-foreground": {
+          "$type": "color",
+          "$value": "oklch(0.985 0.01 256)"
+        }
+      },
+      "dark": {}
+    },
+    "sage": {
+      "light": {
+        "brand": {
+          "$type": "color",
+          "$value": "oklch(0.52 0.075 160)"
+        },
+        "brand-foreground": {
+          "$type": "color",
+          "$value": "oklch(0.985 0.01 160)"
+        }
+      },
+      "dark": {
+        "brand": {
+          "$type": "color",
+          "$value": "oklch(0.76 0.075 160)"
+        },
+        "brand-foreground": {
+          "$type": "color",
+          "$value": "oklch(0.2 0.03 160)"
+        }
+      }
+    },
+    "oxblood": {
+      "light": {
+        "brand": {
+          "$type": "color",
+          "$value": "oklch(0.46 0.13 20)"
+        },
+        "brand-foreground": {
+          "$type": "color",
+          "$value": "oklch(0.985 0.01 20)"
+        }
+      },
+      "dark": {
+        "brand": {
+          "$type": "color",
+          "$value": "oklch(0.72 0.12 22)"
+        },
+        "brand-foreground": {
+          "$type": "color",
+          "$value": "oklch(0.2 0.04 20)"
+        }
+      }
+    },
+    "graphite": {
+      "light": {
+        "brand": {
+          "$type": "color",
+          "$value": "oklch(0.38 0.01 260)"
+        },
+        "brand-foreground": {
+          "$type": "color",
+          "$value": "oklch(0.985 0.002 260)"
+        }
+      },
+      "dark": {
+        "brand": {
+          "$type": "color",
+          "$value": "oklch(0.86 0.005 260)"
+        },
+        "brand-foreground": {
+          "$type": "color",
+          "$value": "oklch(0.17 0.005 260)"
+        }
+      }
+    }
+  }
+}

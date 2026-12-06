@@ -1,0 +1,1860 @@
+{
+  "version": 1,
+  "collections": [
+    {
+      "name": "Loccal UI",
+      "modes": [
+        "light",
+        "dark",
+        "hc-light",
+        "hc-dark",
+        "cobalt-light",
+        "cobalt-dark",
+        "sage-light",
+        "sage-dark",
+        "oxblood-light",
+        "oxblood-dark",
+        "graphite-light",
+        "graphite-dark"
+      ],
+      "variables": [
+        {
+          "name": "color/canvas",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#f6f7f8",
+            "dark": "#07080a",
+            "hc-light": "#f6f7f8",
+            "hc-dark": "#07080a",
+            "cobalt-light": "#f6f7f8",
+            "cobalt-dark": "#07080a",
+            "sage-light": "#f6f7f8",
+            "sage-dark": "#07080a",
+            "oxblood-light": "#f6f7f8",
+            "oxblood-dark": "#07080a",
+            "graphite-light": "#f6f7f8",
+            "graphite-dark": "#07080a"
+          }
+        },
+        {
+          "name": "color/background",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#fbfcfd",
+            "dark": "#0b0c0e",
+            "hc-light": "#fbfcfd",
+            "hc-dark": "#0b0c0e",
+            "cobalt-light": "#fbfcfd",
+            "cobalt-dark": "#0b0c0e",
+            "sage-light": "#fbfcfd",
+            "sage-dark": "#0b0c0e",
+            "oxblood-light": "#fbfcfd",
+            "oxblood-dark": "#0b0c0e",
+            "graphite-light": "#fbfcfd",
+            "graphite-dark": "#0b0c0e"
+          }
+        },
+        {
+          "name": "color/foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#14161a",
+            "dark": "#eff0f2",
+            "hc-light": "#050607",
+            "hc-dark": "#ffffff",
+            "cobalt-light": "#14161a",
+            "cobalt-dark": "#eff0f2",
+            "sage-light": "#14161a",
+            "sage-dark": "#eff0f2",
+            "oxblood-light": "#14161a",
+            "oxblood-dark": "#eff0f2",
+            "graphite-light": "#14161a",
+            "graphite-dark": "#eff0f2"
+          }
+        },
+        {
+          "name": "color/card",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#ffffff",
+            "dark": "#111214",
+            "hc-light": "#ffffff",
+            "hc-dark": "#111214",
+            "cobalt-light": "#ffffff",
+            "cobalt-dark": "#111214",
+            "sage-light": "#ffffff",
+            "sage-dark": "#111214",
+            "oxblood-light": "#ffffff",
+            "oxblood-dark": "#111214",
+            "graphite-light": "#ffffff",
+            "graphite-dark": "#111214"
+          }
+        },
+        {
+          "name": "color/card-foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#14161a",
+            "dark": "#eff0f2",
+            "hc-light": "#050607",
+            "hc-dark": "#ffffff",
+            "cobalt-light": "#14161a",
+            "cobalt-dark": "#eff0f2",
+            "sage-light": "#14161a",
+            "sage-dark": "#eff0f2",
+            "oxblood-light": "#14161a",
+            "oxblood-dark": "#eff0f2",
+            "graphite-light": "#14161a",
+            "graphite-dark": "#eff0f2"
+          }
+        },
+        {
+          "name": "color/popover",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#ffffff",
+            "dark": "#151618",
+            "hc-light": "#ffffff",
+            "hc-dark": "#151618",
+            "cobalt-light": "#ffffff",
+            "cobalt-dark": "#151618",
+            "sage-light": "#ffffff",
+            "sage-dark": "#151618",
+            "oxblood-light": "#ffffff",
+            "oxblood-dark": "#151618",
+            "graphite-light": "#ffffff",
+            "graphite-dark": "#151618"
+          }
+        },
+        {
+          "name": "color/popover-foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#14161a",
+            "dark": "#eff0f2",
+            "hc-light": "#050607",
+            "hc-dark": "#ffffff",
+            "cobalt-light": "#14161a",
+            "cobalt-dark": "#eff0f2",
+            "sage-light": "#14161a",
+            "sage-dark": "#eff0f2",
+            "oxblood-light": "#14161a",
+            "oxblood-dark": "#eff0f2",
+            "graphite-light": "#14161a",
+            "graphite-dark": "#eff0f2"
+          }
+        },
+        {
+          "name": "color/primary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#16181c",
+            "dark": "#eff0f2",
+            "hc-light": "#16181c",
+            "hc-dark": "#eff0f2",
+            "cobalt-light": "#16181c",
+            "cobalt-dark": "#eff0f2",
+            "sage-light": "#16181c",
+            "sage-dark": "#eff0f2",
+            "oxblood-light": "#16181c",
+            "oxblood-dark": "#eff0f2",
+            "graphite-light": "#16181c",
+            "graphite-dark": "#eff0f2"
+          }
+        },
+        {
+          "name": "color/primary-foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#f9fafb",
+            "dark": "#0e0f12",
+            "hc-light": "#f9fafb",
+            "hc-dark": "#0e0f12",
+            "cobalt-light": "#f9fafb",
+            "cobalt-dark": "#0e0f12",
+            "sage-light": "#f9fafb",
+            "sage-dark": "#0e0f12",
+            "oxblood-light": "#f9fafb",
+            "oxblood-dark": "#0e0f12",
+            "graphite-light": "#f9fafb",
+            "graphite-dark": "#0e0f12"
+          }
+        },
+        {
+          "name": "color/secondary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#f1f2f4",
+            "dark": "#1c1e21",
+            "hc-light": "#f1f2f4",
+            "hc-dark": "#1c1e21",
+            "cobalt-light": "#f1f2f4",
+            "cobalt-dark": "#1c1e21",
+            "sage-light": "#f1f2f4",
+            "sage-dark": "#1c1e21",
+            "oxblood-light": "#f1f2f4",
+            "oxblood-dark": "#1c1e21",
+            "graphite-light": "#f1f2f4",
+            "graphite-dark": "#1c1e21"
+          }
+        },
+        {
+          "name": "color/secondary-foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#16181c",
+            "dark": "#eff0f2",
+            "hc-light": "#16181c",
+            "hc-dark": "#eff0f2",
+            "cobalt-light": "#16181c",
+            "cobalt-dark": "#eff0f2",
+            "sage-light": "#16181c",
+            "sage-dark": "#eff0f2",
+            "oxblood-light": "#16181c",
+            "oxblood-dark": "#eff0f2",
+            "graphite-light": "#16181c",
+            "graphite-dark": "#eff0f2"
+          }
+        },
+        {
+          "name": "color/muted",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#f1f2f4",
+            "dark": "#191b1d",
+            "hc-light": "#f1f2f4",
+            "hc-dark": "#191b1d",
+            "cobalt-light": "#f1f2f4",
+            "cobalt-dark": "#191b1d",
+            "sage-light": "#f1f2f4",
+            "sage-dark": "#191b1d",
+            "oxblood-light": "#f1f2f4",
+            "oxblood-dark": "#191b1d",
+            "graphite-light": "#f1f2f4",
+            "graphite-dark": "#191b1d"
+          }
+        },
+        {
+          "name": "color/muted-foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#5f636a",
+            "dark": "#95989f",
+            "hc-light": "#3f4349",
+            "hc-dark": "#c7cbd0",
+            "cobalt-light": "#5f636a",
+            "cobalt-dark": "#95989f",
+            "sage-light": "#5f636a",
+            "sage-dark": "#95989f",
+            "oxblood-light": "#5f636a",
+            "oxblood-dark": "#95989f",
+            "graphite-light": "#5f636a",
+            "graphite-dark": "#95989f"
+          }
+        },
+        {
+          "name": "color/accent",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#edeff2",
+            "dark": "#202225",
+            "hc-light": "#edeff2",
+            "hc-dark": "#202225",
+            "cobalt-light": "#edeff2",
+            "cobalt-dark": "#202225",
+            "sage-light": "#edeff2",
+            "sage-dark": "#202225",
+            "oxblood-light": "#edeff2",
+            "oxblood-dark": "#202225",
+            "graphite-light": "#edeff2",
+            "graphite-dark": "#202225"
+          }
+        },
+        {
+          "name": "color/accent-foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#16181c",
+            "dark": "#eff0f2",
+            "hc-light": "#16181c",
+            "hc-dark": "#eff0f2",
+            "cobalt-light": "#16181c",
+            "cobalt-dark": "#eff0f2",
+            "sage-light": "#16181c",
+            "sage-dark": "#eff0f2",
+            "oxblood-light": "#16181c",
+            "oxblood-dark": "#eff0f2",
+            "graphite-light": "#16181c",
+            "graphite-dark": "#eff0f2"
+          }
+        },
+        {
+          "name": "color/destructive",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#cc3336",
+            "dark": "#ef6663",
+            "hc-light": "#a50013",
+            "hc-dark": "#ff948e",
+            "cobalt-light": "#cc3336",
+            "cobalt-dark": "#ef6663",
+            "sage-light": "#cc3336",
+            "sage-dark": "#ef6663",
+            "oxblood-light": "#cc3336",
+            "oxblood-dark": "#ef6663",
+            "graphite-light": "#cc3336",
+            "graphite-dark": "#ef6663"
+          }
+        },
+        {
+          "name": "color/success",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#348757",
+            "dark": "#66c189",
+            "hc-light": "#00582c",
+            "hc-dark": "#83e7a8",
+            "cobalt-light": "#348757",
+            "cobalt-dark": "#66c189",
+            "sage-light": "#348757",
+            "sage-dark": "#66c189",
+            "oxblood-light": "#348757",
+            "oxblood-dark": "#66c189",
+            "graphite-light": "#348757",
+            "graphite-dark": "#66c189"
+          }
+        },
+        {
+          "name": "color/warning",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#cb882e",
+            "dark": "#e8b45e",
+            "hc-light": "#784900",
+            "hc-dark": "#ffce78",
+            "cobalt-light": "#cb882e",
+            "cobalt-dark": "#e8b45e",
+            "sage-light": "#cb882e",
+            "sage-dark": "#e8b45e",
+            "oxblood-light": "#cb882e",
+            "oxblood-dark": "#e8b45e",
+            "graphite-light": "#cb882e",
+            "graphite-dark": "#e8b45e"
+          }
+        },
+        {
+          "name": "color/border",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#e0e2e5",
+            "dark": "#ffffff14",
+            "hc-light": "#52555b",
+            "hc-dark": "#acaeb1",
+            "cobalt-light": "#e0e2e5",
+            "cobalt-dark": "#ffffff14",
+            "sage-light": "#e0e2e5",
+            "sage-dark": "#ffffff14",
+            "oxblood-light": "#e0e2e5",
+            "oxblood-dark": "#ffffff14",
+            "graphite-light": "#e0e2e5",
+            "graphite-dark": "#ffffff14"
+          }
+        },
+        {
+          "name": "color/input",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#dcdee1",
+            "dark": "#ffffff1c",
+            "hc-light": "#45484d",
+            "hc-dark": "#b5b7bb",
+            "cobalt-light": "#dcdee1",
+            "cobalt-dark": "#ffffff1c",
+            "sage-light": "#dcdee1",
+            "sage-dark": "#ffffff1c",
+            "oxblood-light": "#dcdee1",
+            "oxblood-dark": "#ffffff1c",
+            "graphite-light": "#dcdee1",
+            "graphite-dark": "#ffffff1c"
+          }
+        },
+        {
+          "name": "color/hairline",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#13161b17",
+            "dark": "#ffffff12",
+            "hc-light": "#13161b80",
+            "hc-dark": "#ffffff66",
+            "cobalt-light": "#13161b17",
+            "cobalt-dark": "#ffffff12",
+            "sage-light": "#13161b17",
+            "sage-dark": "#ffffff12",
+            "oxblood-light": "#13161b17",
+            "oxblood-dark": "#ffffff12",
+            "graphite-light": "#13161b17",
+            "graphite-dark": "#ffffff12"
+          }
+        },
+        {
+          "name": "color/highlight",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#ffffffe6",
+            "dark": "#ffffff0e",
+            "hc-light": "#ffffffe6",
+            "hc-dark": "#ffffff0e",
+            "cobalt-light": "#ffffffe6",
+            "cobalt-dark": "#ffffff0e",
+            "sage-light": "#ffffffe6",
+            "sage-dark": "#ffffff0e",
+            "oxblood-light": "#ffffffe6",
+            "oxblood-dark": "#ffffff0e",
+            "graphite-light": "#ffffffe6",
+            "graphite-dark": "#ffffff0e"
+          }
+        },
+        {
+          "name": "color/brand",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#ad7227",
+            "dark": "#e3b56d",
+            "hc-light": "#763c00",
+            "hc-dark": "#ffcf82",
+            "cobalt-light": "#2a68b7",
+            "cobalt-dark": "#e3b56d",
+            "sage-light": "#3f765a",
+            "sage-dark": "#87c0a1",
+            "oxblood-light": "#933239",
+            "oxblood-dark": "#e68582",
+            "graphite-light": "#3f4348",
+            "graphite-dark": "#cfd1d4"
+          }
+        },
+        {
+          "name": "color/brand-foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#fffbf4",
+            "dark": "#1f1306",
+            "hc-light": "#ffffff",
+            "hc-dark": "#0a0501",
+            "cobalt-light": "#f6fbff",
+            "cobalt-dark": "#1f1306",
+            "sage-light": "#f5fcf8",
+            "sage-dark": "#091a11",
+            "oxblood-light": "#fff8f7",
+            "oxblood-dark": "#250e0e",
+            "graphite-light": "#f9fafb",
+            "graphite-dark": "#0e0f12"
+          }
+        },
+        {
+          "name": "color/ring",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#ad7227",
+            "dark": "#e3b56d",
+            "hc-light": "#763c00",
+            "hc-dark": "#ffcf82",
+            "cobalt-light": "#2a68b7",
+            "cobalt-dark": "#e3b56d",
+            "sage-light": "#3f765a",
+            "sage-dark": "#87c0a1",
+            "oxblood-light": "#933239",
+            "oxblood-dark": "#e68582",
+            "graphite-light": "#3f4348",
+            "graphite-dark": "#cfd1d4"
+          }
+        },
+        {
+          "name": "color/chart-1",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#ad7227",
+            "dark": "#e3b56d",
+            "hc-light": "#763c00",
+            "hc-dark": "#ffcf82",
+            "cobalt-light": "#2a68b7",
+            "cobalt-dark": "#e3b56d",
+            "sage-light": "#3f765a",
+            "sage-dark": "#87c0a1",
+            "oxblood-light": "#933239",
+            "oxblood-dark": "#e68582",
+            "graphite-light": "#3f4348",
+            "graphite-dark": "#cfd1d4"
+          }
+        },
+        {
+          "name": "color/chart-2",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#4a4d53",
+            "dark": "#c2c4c8",
+            "hc-light": "#4a4d53",
+            "hc-dark": "#c2c4c8",
+            "cobalt-light": "#4a4d53",
+            "cobalt-dark": "#c2c4c8",
+            "sage-light": "#4a4d53",
+            "sage-dark": "#c2c4c8",
+            "oxblood-light": "#4a4d53",
+            "oxblood-dark": "#c2c4c8",
+            "graphite-light": "#4a4d53",
+            "graphite-dark": "#c2c4c8"
+          }
+        },
+        {
+          "name": "color/chart-3",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#7d8086",
+            "dark": "#83868b",
+            "hc-light": "#7d8086",
+            "hc-dark": "#83868b",
+            "cobalt-light": "#7d8086",
+            "cobalt-dark": "#83868b",
+            "sage-light": "#7d8086",
+            "sage-dark": "#83868b",
+            "oxblood-light": "#7d8086",
+            "oxblood-dark": "#83868b",
+            "graphite-light": "#7d8086",
+            "graphite-dark": "#83868b"
+          }
+        },
+        {
+          "name": "color/chart-4",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#abaeb3",
+            "dark": "#53555a",
+            "hc-light": "#abaeb3",
+            "hc-dark": "#53555a",
+            "cobalt-light": "#abaeb3",
+            "cobalt-dark": "#53555a",
+            "sage-light": "#abaeb3",
+            "sage-dark": "#53555a",
+            "oxblood-light": "#abaeb3",
+            "oxblood-dark": "#53555a",
+            "graphite-light": "#abaeb3",
+            "graphite-dark": "#53555a"
+          }
+        },
+        {
+          "name": "color/chart-5",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#cfd1d5",
+            "dark": "#343539",
+            "hc-light": "#cfd1d5",
+            "hc-dark": "#343539",
+            "cobalt-light": "#cfd1d5",
+            "cobalt-dark": "#343539",
+            "sage-light": "#cfd1d5",
+            "sage-dark": "#343539",
+            "oxblood-light": "#cfd1d5",
+            "oxblood-dark": "#343539",
+            "graphite-light": "#cfd1d5",
+            "graphite-dark": "#343539"
+          }
+        },
+        {
+          "name": "color/sidebar",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#f8f8fa",
+            "dark": "#0d0e10",
+            "hc-light": "#f8f8fa",
+            "hc-dark": "#0d0e10",
+            "cobalt-light": "#f8f8fa",
+            "cobalt-dark": "#0d0e10",
+            "sage-light": "#f8f8fa",
+            "sage-dark": "#0d0e10",
+            "oxblood-light": "#f8f8fa",
+            "oxblood-dark": "#0d0e10",
+            "graphite-light": "#f8f8fa",
+            "graphite-dark": "#0d0e10"
+          }
+        },
+        {
+          "name": "color/sidebar-foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#14161a",
+            "dark": "#eff0f2",
+            "hc-light": "#14161a",
+            "hc-dark": "#eff0f2",
+            "cobalt-light": "#14161a",
+            "cobalt-dark": "#eff0f2",
+            "sage-light": "#14161a",
+            "sage-dark": "#eff0f2",
+            "oxblood-light": "#14161a",
+            "oxblood-dark": "#eff0f2",
+            "graphite-light": "#14161a",
+            "graphite-dark": "#eff0f2"
+          }
+        },
+        {
+          "name": "color/sidebar-primary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#16181c",
+            "dark": "#eff0f2",
+            "hc-light": "#16181c",
+            "hc-dark": "#eff0f2",
+            "cobalt-light": "#16181c",
+            "cobalt-dark": "#eff0f2",
+            "sage-light": "#16181c",
+            "sage-dark": "#eff0f2",
+            "oxblood-light": "#16181c",
+            "oxblood-dark": "#eff0f2",
+            "graphite-light": "#16181c",
+            "graphite-dark": "#eff0f2"
+          }
+        },
+        {
+          "name": "color/sidebar-primary-foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#f9fafb",
+            "dark": "#0e0f12",
+            "hc-light": "#f9fafb",
+            "hc-dark": "#0e0f12",
+            "cobalt-light": "#f9fafb",
+            "cobalt-dark": "#0e0f12",
+            "sage-light": "#f9fafb",
+            "sage-dark": "#0e0f12",
+            "oxblood-light": "#f9fafb",
+            "oxblood-dark": "#0e0f12",
+            "graphite-light": "#f9fafb",
+            "graphite-dark": "#0e0f12"
+          }
+        },
+        {
+          "name": "color/sidebar-accent",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#edeef1",
+            "dark": "#1b1d20",
+            "hc-light": "#edeef1",
+            "hc-dark": "#1b1d20",
+            "cobalt-light": "#edeef1",
+            "cobalt-dark": "#1b1d20",
+            "sage-light": "#edeef1",
+            "sage-dark": "#1b1d20",
+            "oxblood-light": "#edeef1",
+            "oxblood-dark": "#1b1d20",
+            "graphite-light": "#edeef1",
+            "graphite-dark": "#1b1d20"
+          }
+        },
+        {
+          "name": "color/sidebar-accent-foreground",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#16181c",
+            "dark": "#eff0f2",
+            "hc-light": "#16181c",
+            "hc-dark": "#eff0f2",
+            "cobalt-light": "#16181c",
+            "cobalt-dark": "#eff0f2",
+            "sage-light": "#16181c",
+            "sage-dark": "#eff0f2",
+            "oxblood-light": "#16181c",
+            "oxblood-dark": "#eff0f2",
+            "graphite-light": "#16181c",
+            "graphite-dark": "#eff0f2"
+          }
+        },
+        {
+          "name": "color/sidebar-border",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#e1e3e6",
+            "dark": "#ffffff12",
+            "hc-light": "#e1e3e6",
+            "hc-dark": "#ffffff12",
+            "cobalt-light": "#e1e3e6",
+            "cobalt-dark": "#ffffff12",
+            "sage-light": "#e1e3e6",
+            "sage-dark": "#ffffff12",
+            "oxblood-light": "#e1e3e6",
+            "oxblood-dark": "#ffffff12",
+            "graphite-light": "#e1e3e6",
+            "graphite-dark": "#ffffff12"
+          }
+        },
+        {
+          "name": "color/sidebar-ring",
+          "type": "COLOR",
+          "valuesByMode": {
+            "light": "#ad7227",
+            "dark": "#e3b56d",
+            "hc-light": "#763c00",
+            "hc-dark": "#ffcf82",
+            "cobalt-light": "#2a68b7",
+            "cobalt-dark": "#e3b56d",
+            "sage-light": "#3f765a",
+            "sage-dark": "#87c0a1",
+            "oxblood-light": "#933239",
+            "oxblood-dark": "#e68582",
+            "graphite-light": "#3f4348",
+            "graphite-dark": "#cfd1d4"
+          }
+        },
+        {
+          "name": "radius/base",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 10,
+            "dark": 10,
+            "hc-light": 10,
+            "hc-dark": 10,
+            "cobalt-light": 10,
+            "cobalt-dark": 10,
+            "sage-light": 10,
+            "sage-dark": 10,
+            "oxblood-light": 10,
+            "oxblood-dark": 10,
+            "graphite-light": 10,
+            "graphite-dark": 10
+          }
+        },
+        {
+          "name": "radius/full",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 9999,
+            "dark": 9999,
+            "hc-light": 9999,
+            "hc-dark": 9999,
+            "cobalt-light": 9999,
+            "cobalt-dark": 9999,
+            "sage-light": 9999,
+            "sage-dark": 9999,
+            "oxblood-light": 9999,
+            "oxblood-dark": 9999,
+            "graphite-light": 9999,
+            "graphite-dark": 9999
+          }
+        },
+        {
+          "name": "font/size/2xs",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 11,
+            "dark": 11,
+            "hc-light": 11,
+            "hc-dark": 11,
+            "cobalt-light": 11,
+            "cobalt-dark": 11,
+            "sage-light": 11,
+            "sage-dark": 11,
+            "oxblood-light": 11,
+            "oxblood-dark": 11,
+            "graphite-light": 11,
+            "graphite-dark": 11
+          }
+        },
+        {
+          "name": "font/size/xs",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 12,
+            "dark": 12,
+            "hc-light": 12,
+            "hc-dark": 12,
+            "cobalt-light": 12,
+            "cobalt-dark": 12,
+            "sage-light": 12,
+            "sage-dark": 12,
+            "oxblood-light": 12,
+            "oxblood-dark": 12,
+            "graphite-light": 12,
+            "graphite-dark": 12
+          }
+        },
+        {
+          "name": "font/size/sm",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 13,
+            "dark": 13,
+            "hc-light": 13,
+            "hc-dark": 13,
+            "cobalt-light": 13,
+            "cobalt-dark": 13,
+            "sage-light": 13,
+            "sage-dark": 13,
+            "oxblood-light": 13,
+            "oxblood-dark": 13,
+            "graphite-light": 13,
+            "graphite-dark": 13
+          }
+        },
+        {
+          "name": "font/size/base",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 14,
+            "dark": 14,
+            "hc-light": 14,
+            "hc-dark": 14,
+            "cobalt-light": 14,
+            "cobalt-dark": 14,
+            "sage-light": 14,
+            "sage-dark": 14,
+            "oxblood-light": 14,
+            "oxblood-dark": 14,
+            "graphite-light": 14,
+            "graphite-dark": 14
+          }
+        },
+        {
+          "name": "font/size/md",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 16,
+            "dark": 16,
+            "hc-light": 16,
+            "hc-dark": 16,
+            "cobalt-light": 16,
+            "cobalt-dark": 16,
+            "sage-light": 16,
+            "sage-dark": 16,
+            "oxblood-light": 16,
+            "oxblood-dark": 16,
+            "graphite-light": 16,
+            "graphite-dark": 16
+          }
+        },
+        {
+          "name": "font/size/lg",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 18,
+            "dark": 18,
+            "hc-light": 18,
+            "hc-dark": 18,
+            "cobalt-light": 18,
+            "cobalt-dark": 18,
+            "sage-light": 18,
+            "sage-dark": 18,
+            "oxblood-light": 18,
+            "oxblood-dark": 18,
+            "graphite-light": 18,
+            "graphite-dark": 18
+          }
+        },
+        {
+          "name": "font/size/xl",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 20,
+            "dark": 20,
+            "hc-light": 20,
+            "hc-dark": 20,
+            "cobalt-light": 20,
+            "cobalt-dark": 20,
+            "sage-light": 20,
+            "sage-dark": 20,
+            "oxblood-light": 20,
+            "oxblood-dark": 20,
+            "graphite-light": 20,
+            "graphite-dark": 20
+          }
+        },
+        {
+          "name": "font/size/2xl",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 24,
+            "dark": 24,
+            "hc-light": 24,
+            "hc-dark": 24,
+            "cobalt-light": 24,
+            "cobalt-dark": 24,
+            "sage-light": 24,
+            "sage-dark": 24,
+            "oxblood-light": 24,
+            "oxblood-dark": 24,
+            "graphite-light": 24,
+            "graphite-dark": 24
+          }
+        },
+        {
+          "name": "font/size/3xl",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 30,
+            "dark": 30,
+            "hc-light": 30,
+            "hc-dark": 30,
+            "cobalt-light": 30,
+            "cobalt-dark": 30,
+            "sage-light": 30,
+            "sage-dark": 30,
+            "oxblood-light": 30,
+            "oxblood-dark": 30,
+            "graphite-light": 30,
+            "graphite-dark": 30
+          }
+        },
+        {
+          "name": "font/size/4xl",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 36,
+            "dark": 36,
+            "hc-light": 36,
+            "hc-dark": 36,
+            "cobalt-light": 36,
+            "cobalt-dark": 36,
+            "sage-light": 36,
+            "sage-dark": 36,
+            "oxblood-light": 36,
+            "oxblood-dark": 36,
+            "graphite-light": 36,
+            "graphite-dark": 36
+          }
+        },
+        {
+          "name": "font/leading/tight",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 1.2,
+            "dark": 1.2,
+            "hc-light": 1.2,
+            "hc-dark": 1.2,
+            "cobalt-light": 1.2,
+            "cobalt-dark": 1.2,
+            "sage-light": 1.2,
+            "sage-dark": 1.2,
+            "oxblood-light": 1.2,
+            "oxblood-dark": 1.2,
+            "graphite-light": 1.2,
+            "graphite-dark": 1.2
+          }
+        },
+        {
+          "name": "font/leading/snug",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 1.35,
+            "dark": 1.35,
+            "hc-light": 1.35,
+            "hc-dark": 1.35,
+            "cobalt-light": 1.35,
+            "cobalt-dark": 1.35,
+            "sage-light": 1.35,
+            "sage-dark": 1.35,
+            "oxblood-light": 1.35,
+            "oxblood-dark": 1.35,
+            "graphite-light": 1.35,
+            "graphite-dark": 1.35
+          }
+        },
+        {
+          "name": "font/leading/normal",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 1.5,
+            "dark": 1.5,
+            "hc-light": 1.5,
+            "hc-dark": 1.5,
+            "cobalt-light": 1.5,
+            "cobalt-dark": 1.5,
+            "sage-light": 1.5,
+            "sage-dark": 1.5,
+            "oxblood-light": 1.5,
+            "oxblood-dark": 1.5,
+            "graphite-light": 1.5,
+            "graphite-dark": 1.5
+          }
+        },
+        {
+          "name": "font/leading/relaxed",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 1.65,
+            "dark": 1.65,
+            "hc-light": 1.65,
+            "hc-dark": 1.65,
+            "cobalt-light": 1.65,
+            "cobalt-dark": 1.65,
+            "sage-light": 1.65,
+            "sage-dark": 1.65,
+            "oxblood-light": 1.65,
+            "oxblood-dark": 1.65,
+            "graphite-light": 1.65,
+            "graphite-dark": 1.65
+          }
+        },
+        {
+          "name": "font/tracking/tight",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": -0.02,
+            "dark": -0.02,
+            "hc-light": -0.02,
+            "hc-dark": -0.02,
+            "cobalt-light": -0.02,
+            "cobalt-dark": -0.02,
+            "sage-light": -0.02,
+            "sage-dark": -0.02,
+            "oxblood-light": -0.02,
+            "oxblood-dark": -0.02,
+            "graphite-light": -0.02,
+            "graphite-dark": -0.02
+          }
+        },
+        {
+          "name": "font/tracking/normal",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 0,
+            "dark": 0,
+            "hc-light": 0,
+            "hc-dark": 0,
+            "cobalt-light": 0,
+            "cobalt-dark": 0,
+            "sage-light": 0,
+            "sage-dark": 0,
+            "oxblood-light": 0,
+            "oxblood-dark": 0,
+            "graphite-light": 0,
+            "graphite-dark": 0
+          }
+        },
+        {
+          "name": "font/tracking/wide",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 0.04,
+            "dark": 0.04,
+            "hc-light": 0.04,
+            "hc-dark": 0.04,
+            "cobalt-light": 0.04,
+            "cobalt-dark": 0.04,
+            "sage-light": 0.04,
+            "sage-dark": 0.04,
+            "oxblood-light": 0.04,
+            "oxblood-dark": 0.04,
+            "graphite-light": 0.04,
+            "graphite-dark": 0.04
+          }
+        },
+        {
+          "name": "space/0",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 0,
+            "dark": 0,
+            "hc-light": 0,
+            "hc-dark": 0,
+            "cobalt-light": 0,
+            "cobalt-dark": 0,
+            "sage-light": 0,
+            "sage-dark": 0,
+            "oxblood-light": 0,
+            "oxblood-dark": 0,
+            "graphite-light": 0,
+            "graphite-dark": 0
+          }
+        },
+        {
+          "name": "space/1",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 4,
+            "dark": 4,
+            "hc-light": 4,
+            "hc-dark": 4,
+            "cobalt-light": 4,
+            "cobalt-dark": 4,
+            "sage-light": 4,
+            "sage-dark": 4,
+            "oxblood-light": 4,
+            "oxblood-dark": 4,
+            "graphite-light": 4,
+            "graphite-dark": 4
+          }
+        },
+        {
+          "name": "space/2",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 8,
+            "dark": 8,
+            "hc-light": 8,
+            "hc-dark": 8,
+            "cobalt-light": 8,
+            "cobalt-dark": 8,
+            "sage-light": 8,
+            "sage-dark": 8,
+            "oxblood-light": 8,
+            "oxblood-dark": 8,
+            "graphite-light": 8,
+            "graphite-dark": 8
+          }
+        },
+        {
+          "name": "space/3",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 12,
+            "dark": 12,
+            "hc-light": 12,
+            "hc-dark": 12,
+            "cobalt-light": 12,
+            "cobalt-dark": 12,
+            "sage-light": 12,
+            "sage-dark": 12,
+            "oxblood-light": 12,
+            "oxblood-dark": 12,
+            "graphite-light": 12,
+            "graphite-dark": 12
+          }
+        },
+        {
+          "name": "space/4",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 16,
+            "dark": 16,
+            "hc-light": 16,
+            "hc-dark": 16,
+            "cobalt-light": 16,
+            "cobalt-dark": 16,
+            "sage-light": 16,
+            "sage-dark": 16,
+            "oxblood-light": 16,
+            "oxblood-dark": 16,
+            "graphite-light": 16,
+            "graphite-dark": 16
+          }
+        },
+        {
+          "name": "space/5",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 20,
+            "dark": 20,
+            "hc-light": 20,
+            "hc-dark": 20,
+            "cobalt-light": 20,
+            "cobalt-dark": 20,
+            "sage-light": 20,
+            "sage-dark": 20,
+            "oxblood-light": 20,
+            "oxblood-dark": 20,
+            "graphite-light": 20,
+            "graphite-dark": 20
+          }
+        },
+        {
+          "name": "space/6",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 24,
+            "dark": 24,
+            "hc-light": 24,
+            "hc-dark": 24,
+            "cobalt-light": 24,
+            "cobalt-dark": 24,
+            "sage-light": 24,
+            "sage-dark": 24,
+            "oxblood-light": 24,
+            "oxblood-dark": 24,
+            "graphite-light": 24,
+            "graphite-dark": 24
+          }
+        },
+        {
+          "name": "space/8",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 32,
+            "dark": 32,
+            "hc-light": 32,
+            "hc-dark": 32,
+            "cobalt-light": 32,
+            "cobalt-dark": 32,
+            "sage-light": 32,
+            "sage-dark": 32,
+            "oxblood-light": 32,
+            "oxblood-dark": 32,
+            "graphite-light": 32,
+            "graphite-dark": 32
+          }
+        },
+        {
+          "name": "space/10",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 40,
+            "dark": 40,
+            "hc-light": 40,
+            "hc-dark": 40,
+            "cobalt-light": 40,
+            "cobalt-dark": 40,
+            "sage-light": 40,
+            "sage-dark": 40,
+            "oxblood-light": 40,
+            "oxblood-dark": 40,
+            "graphite-light": 40,
+            "graphite-dark": 40
+          }
+        },
+        {
+          "name": "space/12",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 48,
+            "dark": 48,
+            "hc-light": 48,
+            "hc-dark": 48,
+            "cobalt-light": 48,
+            "cobalt-dark": 48,
+            "sage-light": 48,
+            "sage-dark": 48,
+            "oxblood-light": 48,
+            "oxblood-dark": 48,
+            "graphite-light": 48,
+            "graphite-dark": 48
+          }
+        },
+        {
+          "name": "space/16",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 64,
+            "dark": 64,
+            "hc-light": 64,
+            "hc-dark": 64,
+            "cobalt-light": 64,
+            "cobalt-dark": 64,
+            "sage-light": 64,
+            "sage-dark": 64,
+            "oxblood-light": 64,
+            "oxblood-dark": 64,
+            "graphite-light": 64,
+            "graphite-dark": 64
+          }
+        },
+        {
+          "name": "space/0_5",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 2,
+            "dark": 2,
+            "hc-light": 2,
+            "hc-dark": 2,
+            "cobalt-light": 2,
+            "cobalt-dark": 2,
+            "sage-light": 2,
+            "sage-dark": 2,
+            "oxblood-light": 2,
+            "oxblood-dark": 2,
+            "graphite-light": 2,
+            "graphite-dark": 2
+          }
+        },
+        {
+          "name": "space/1_5",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 6,
+            "dark": 6,
+            "hc-light": 6,
+            "hc-dark": 6,
+            "cobalt-light": 6,
+            "cobalt-dark": 6,
+            "sage-light": 6,
+            "sage-dark": 6,
+            "oxblood-light": 6,
+            "oxblood-dark": 6,
+            "graphite-light": 6,
+            "graphite-dark": 6
+          }
+        },
+        {
+          "name": "border/width/hairline",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 1,
+            "dark": 1,
+            "hc-light": 1,
+            "hc-dark": 1,
+            "cobalt-light": 1,
+            "cobalt-dark": 1,
+            "sage-light": 1,
+            "sage-dark": 1,
+            "oxblood-light": 1,
+            "oxblood-dark": 1,
+            "graphite-light": 1,
+            "graphite-dark": 1
+          }
+        },
+        {
+          "name": "border/width/focus",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 2,
+            "dark": 2,
+            "hc-light": 2,
+            "hc-dark": 2,
+            "cobalt-light": 2,
+            "cobalt-dark": 2,
+            "sage-light": 2,
+            "sage-dark": 2,
+            "oxblood-light": 2,
+            "oxblood-dark": 2,
+            "graphite-light": 2,
+            "graphite-dark": 2
+          }
+        },
+        {
+          "name": "border/width/strong",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 2,
+            "dark": 2,
+            "hc-light": 2,
+            "hc-dark": 2,
+            "cobalt-light": 2,
+            "cobalt-dark": 2,
+            "sage-light": 2,
+            "sage-dark": 2,
+            "oxblood-light": 2,
+            "oxblood-dark": 2,
+            "graphite-light": 2,
+            "graphite-dark": 2
+          }
+        },
+        {
+          "name": "motion/duration/instant",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 0,
+            "dark": 0,
+            "hc-light": 0,
+            "hc-dark": 0,
+            "cobalt-light": 0,
+            "cobalt-dark": 0,
+            "sage-light": 0,
+            "sage-dark": 0,
+            "oxblood-light": 0,
+            "oxblood-dark": 0,
+            "graphite-light": 0,
+            "graphite-dark": 0
+          }
+        },
+        {
+          "name": "motion/duration/fast",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 100,
+            "dark": 100,
+            "hc-light": 100,
+            "hc-dark": 100,
+            "cobalt-light": 100,
+            "cobalt-dark": 100,
+            "sage-light": 100,
+            "sage-dark": 100,
+            "oxblood-light": 100,
+            "oxblood-dark": 100,
+            "graphite-light": 100,
+            "graphite-dark": 100
+          }
+        },
+        {
+          "name": "motion/duration/base",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 160,
+            "dark": 160,
+            "hc-light": 160,
+            "hc-dark": 160,
+            "cobalt-light": 160,
+            "cobalt-dark": 160,
+            "sage-light": 160,
+            "sage-dark": 160,
+            "oxblood-light": 160,
+            "oxblood-dark": 160,
+            "graphite-light": 160,
+            "graphite-dark": 160
+          }
+        },
+        {
+          "name": "motion/duration/slow",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 240,
+            "dark": 240,
+            "hc-light": 240,
+            "hc-dark": 240,
+            "cobalt-light": 240,
+            "cobalt-dark": 240,
+            "sage-light": 240,
+            "sage-dark": 240,
+            "oxblood-light": 240,
+            "oxblood-dark": 240,
+            "graphite-light": 240,
+            "graphite-dark": 240
+          }
+        },
+        {
+          "name": "motion/duration/slower",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 360,
+            "dark": 360,
+            "hc-light": 360,
+            "hc-dark": 360,
+            "cobalt-light": 360,
+            "cobalt-dark": 360,
+            "sage-light": 360,
+            "sage-dark": 360,
+            "oxblood-light": 360,
+            "oxblood-dark": 360,
+            "graphite-light": 360,
+            "graphite-dark": 360
+          }
+        },
+        {
+          "name": "z/base",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 0,
+            "dark": 0,
+            "hc-light": 0,
+            "hc-dark": 0,
+            "cobalt-light": 0,
+            "cobalt-dark": 0,
+            "sage-light": 0,
+            "sage-dark": 0,
+            "oxblood-light": 0,
+            "oxblood-dark": 0,
+            "graphite-light": 0,
+            "graphite-dark": 0
+          }
+        },
+        {
+          "name": "z/sticky",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 10,
+            "dark": 10,
+            "hc-light": 10,
+            "hc-dark": 10,
+            "cobalt-light": 10,
+            "cobalt-dark": 10,
+            "sage-light": 10,
+            "sage-dark": 10,
+            "oxblood-light": 10,
+            "oxblood-dark": 10,
+            "graphite-light": 10,
+            "graphite-dark": 10
+          }
+        },
+        {
+          "name": "z/titlebar",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 20,
+            "dark": 20,
+            "hc-light": 20,
+            "hc-dark": 20,
+            "cobalt-light": 20,
+            "cobalt-dark": 20,
+            "sage-light": 20,
+            "sage-dark": 20,
+            "oxblood-light": 20,
+            "oxblood-dark": 20,
+            "graphite-light": 20,
+            "graphite-dark": 20
+          }
+        },
+        {
+          "name": "z/dropdown",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 30,
+            "dark": 30,
+            "hc-light": 30,
+            "hc-dark": 30,
+            "cobalt-light": 30,
+            "cobalt-dark": 30,
+            "sage-light": 30,
+            "sage-dark": 30,
+            "oxblood-light": 30,
+            "oxblood-dark": 30,
+            "graphite-light": 30,
+            "graphite-dark": 30
+          }
+        },
+        {
+          "name": "z/overlay",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 40,
+            "dark": 40,
+            "hc-light": 40,
+            "hc-dark": 40,
+            "cobalt-light": 40,
+            "cobalt-dark": 40,
+            "sage-light": 40,
+            "sage-dark": 40,
+            "oxblood-light": 40,
+            "oxblood-dark": 40,
+            "graphite-light": 40,
+            "graphite-dark": 40
+          }
+        },
+        {
+          "name": "z/modal",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 50,
+            "dark": 50,
+            "hc-light": 50,
+            "hc-dark": 50,
+            "cobalt-light": 50,
+            "cobalt-dark": 50,
+            "sage-light": 50,
+            "sage-dark": 50,
+            "oxblood-light": 50,
+            "oxblood-dark": 50,
+            "graphite-light": 50,
+            "graphite-dark": 50
+          }
+        },
+        {
+          "name": "z/popover",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 60,
+            "dark": 60,
+            "hc-light": 60,
+            "hc-dark": 60,
+            "cobalt-light": 60,
+            "cobalt-dark": 60,
+            "sage-light": 60,
+            "sage-dark": 60,
+            "oxblood-light": 60,
+            "oxblood-dark": 60,
+            "graphite-light": 60,
+            "graphite-dark": 60
+          }
+        },
+        {
+          "name": "z/toast",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 70,
+            "dark": 70,
+            "hc-light": 70,
+            "hc-dark": 70,
+            "cobalt-light": 70,
+            "cobalt-dark": 70,
+            "sage-light": 70,
+            "sage-dark": 70,
+            "oxblood-light": 70,
+            "oxblood-dark": 70,
+            "graphite-light": 70,
+            "graphite-dark": 70
+          }
+        },
+        {
+          "name": "z/tooltip",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 80,
+            "dark": 80,
+            "hc-light": 80,
+            "hc-dark": 80,
+            "cobalt-light": 80,
+            "cobalt-dark": 80,
+            "sage-light": 80,
+            "sage-dark": 80,
+            "oxblood-light": 80,
+            "oxblood-dark": 80,
+            "graphite-light": 80,
+            "graphite-dark": 80
+          }
+        },
+        {
+          "name": "z/omni",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 90,
+            "dark": 90,
+            "hc-light": 90,
+            "hc-dark": 90,
+            "cobalt-light": 90,
+            "cobalt-dark": 90,
+            "sage-light": 90,
+            "sage-dark": 90,
+            "oxblood-light": 90,
+            "oxblood-dark": 90,
+            "graphite-light": 90,
+            "graphite-dark": 90
+          }
+        },
+        {
+          "name": "breakpoint/sm",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 640,
+            "dark": 640,
+            "hc-light": 640,
+            "hc-dark": 640,
+            "cobalt-light": 640,
+            "cobalt-dark": 640,
+            "sage-light": 640,
+            "sage-dark": 640,
+            "oxblood-light": 640,
+            "oxblood-dark": 640,
+            "graphite-light": 640,
+            "graphite-dark": 640
+          }
+        },
+        {
+          "name": "breakpoint/md",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 768,
+            "dark": 768,
+            "hc-light": 768,
+            "hc-dark": 768,
+            "cobalt-light": 768,
+            "cobalt-dark": 768,
+            "sage-light": 768,
+            "sage-dark": 768,
+            "oxblood-light": 768,
+            "oxblood-dark": 768,
+            "graphite-light": 768,
+            "graphite-dark": 768
+          }
+        },
+        {
+          "name": "breakpoint/lg",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 1024,
+            "dark": 1024,
+            "hc-light": 1024,
+            "hc-dark": 1024,
+            "cobalt-light": 1024,
+            "cobalt-dark": 1024,
+            "sage-light": 1024,
+            "sage-dark": 1024,
+            "oxblood-light": 1024,
+            "oxblood-dark": 1024,
+            "graphite-light": 1024,
+            "graphite-dark": 1024
+          }
+        },
+        {
+          "name": "breakpoint/xl",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 1280,
+            "dark": 1280,
+            "hc-light": 1280,
+            "hc-dark": 1280,
+            "cobalt-light": 1280,
+            "cobalt-dark": 1280,
+            "sage-light": 1280,
+            "sage-dark": 1280,
+            "oxblood-light": 1280,
+            "oxblood-dark": 1280,
+            "graphite-light": 1280,
+            "graphite-dark": 1280
+          }
+        },
+        {
+          "name": "breakpoint/2xl",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 1536,
+            "dark": 1536,
+            "hc-light": 1536,
+            "hc-dark": 1536,
+            "cobalt-light": 1536,
+            "cobalt-dark": 1536,
+            "sage-light": 1536,
+            "sage-dark": 1536,
+            "oxblood-light": 1536,
+            "oxblood-dark": 1536,
+            "graphite-light": 1536,
+            "graphite-dark": 1536
+          }
+        },
+        {
+          "name": "density/titlebar",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 38,
+            "dark": 38,
+            "hc-light": 38,
+            "hc-dark": 38,
+            "cobalt-light": 38,
+            "cobalt-dark": 38,
+            "sage-light": 38,
+            "sage-dark": 38,
+            "oxblood-light": 38,
+            "oxblood-dark": 38,
+            "graphite-light": 38,
+            "graphite-dark": 38
+          }
+        },
+        {
+          "name": "density/ribbon",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 44,
+            "dark": 44,
+            "hc-light": 44,
+            "hc-dark": 44,
+            "cobalt-light": 44,
+            "cobalt-dark": 44,
+            "sage-light": 44,
+            "sage-dark": 44,
+            "oxblood-light": 44,
+            "oxblood-dark": 44,
+            "graphite-light": 44,
+            "graphite-dark": 44
+          }
+        },
+        {
+          "name": "density/statusbar",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 24,
+            "dark": 24,
+            "hc-light": 24,
+            "hc-dark": 24,
+            "cobalt-light": 24,
+            "cobalt-dark": 24,
+            "sage-light": 24,
+            "sage-dark": 24,
+            "oxblood-light": 24,
+            "oxblood-dark": 24,
+            "graphite-light": 24,
+            "graphite-dark": 24
+          }
+        },
+        {
+          "name": "density/control-compact",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 28,
+            "dark": 28,
+            "hc-light": 28,
+            "hc-dark": 28,
+            "cobalt-light": 28,
+            "cobalt-dark": 28,
+            "sage-light": 28,
+            "sage-dark": 28,
+            "oxblood-light": 28,
+            "oxblood-dark": 28,
+            "graphite-light": 28,
+            "graphite-dark": 28
+          }
+        },
+        {
+          "name": "density/control-default",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 32,
+            "dark": 32,
+            "hc-light": 32,
+            "hc-dark": 32,
+            "cobalt-light": 32,
+            "cobalt-dark": 32,
+            "sage-light": 32,
+            "sage-dark": 32,
+            "oxblood-light": 32,
+            "oxblood-dark": 32,
+            "graphite-light": 32,
+            "graphite-dark": 32
+          }
+        },
+        {
+          "name": "density/control-comfortable",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 40,
+            "dark": 40,
+            "hc-light": 40,
+            "hc-dark": 40,
+            "cobalt-light": 40,
+            "cobalt-dark": 40,
+            "sage-light": 40,
+            "sage-dark": 40,
+            "oxblood-light": 40,
+            "oxblood-dark": 40,
+            "graphite-light": 40,
+            "graphite-dark": 40
+          }
+        },
+        {
+          "name": "density/row-compact",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 28,
+            "dark": 28,
+            "hc-light": 28,
+            "hc-dark": 28,
+            "cobalt-light": 28,
+            "cobalt-dark": 28,
+            "sage-light": 28,
+            "sage-dark": 28,
+            "oxblood-light": 28,
+            "oxblood-dark": 28,
+            "graphite-light": 28,
+            "graphite-dark": 28
+          }
+        },
+        {
+          "name": "density/row-comfortable",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 40,
+            "dark": 40,
+            "hc-light": 40,
+            "hc-dark": 40,
+            "cobalt-light": 40,
+            "cobalt-dark": 40,
+            "sage-light": 40,
+            "sage-dark": 40,
+            "oxblood-light": 40,
+            "oxblood-dark": 40,
+            "graphite-light": 40,
+            "graphite-dark": 40
+          }
+        },
+        {
+          "name": "density/hit-target-min",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "light": 24,
+            "dark": 24,
+            "hc-light": 24,
+            "hc-dark": 24,
+            "cobalt-light": 24,
+            "cobalt-dark": 24,
+            "sage-light": 24,
+            "sage-dark": 24,
+            "oxblood-light": 24,
+            "oxblood-dark": 24,
+            "graphite-light": 24,
+            "graphite-dark": 24
+          }
+        }
+      ]
+    }
+  ]
+}

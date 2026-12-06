@@ -1,0 +1,40 @@
+{
+  "name": "@loccal/angular",
+  "version": "0.1.0",
+  "description": "Loccal Angular: componentes standalone sobre os custom elements de @loccal/ui/wc (Light DOM).",
+  "license": "MIT",
+  "author": "Marcelo Matzembacher",
+  "keywords": [
+    "angular",
+    "adapter"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "ngc -p tsconfig.build.json",
+    "typecheck:example": "ngc -p ../examples/angular/tsconfig.json"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  },
+  "peerDependencies": {
+    "@angular/core": ">=19.0.0",
+    "@loccal/core": "^0.1.0",
+    "@loccal/ui": "^0.2.0"
+  },
+  "devDependencies": {
+    "@angular/compiler": "^22.3.2",
+    "@angular/compiler-cli": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
+    "rxjs": "^7.8.0",
+    "typescript": "~6.0.3",
+    "@angular/common": "^22.3.2"
+  }
+}

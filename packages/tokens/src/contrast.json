@@ -1,0 +1,125 @@
+{
+  "$description": "Pares de contraste verificados por tema. min: razao minima. 'text' segue WCAG 1.4.3 (4.5 AA / 7 AAA); 'ui' segue 1.4.11 (3).",
+  "pairs": [
+    {
+      "fg": "foreground",
+      "bg": "background",
+      "kind": "text"
+    },
+    {
+      "fg": "foreground",
+      "bg": "canvas",
+      "kind": "text"
+    },
+    {
+      "fg": "card-foreground",
+      "bg": "card",
+      "kind": "text"
+    },
+    {
+      "fg": "popover-foreground",
+      "bg": "popover",
+      "kind": "text"
+    },
+    {
+      "fg": "primary-foreground",
+      "bg": "primary",
+      "kind": "text"
+    },
+    {
+      "fg": "secondary-foreground",
+      "bg": "secondary",
+      "kind": "text"
+    },
+    {
+      "fg": "accent-foreground",
+      "bg": "accent",
+      "kind": "text"
+    },
+    {
+      "fg": "sidebar-foreground",
+      "bg": "sidebar",
+      "kind": "text"
+    },
+    {
+      "fg": "muted-foreground",
+      "bg": "background",
+      "kind": "text"
+    },
+    {
+      "fg": "muted-foreground",
+      "bg": "card",
+      "kind": "text"
+    },
+    {
+      "fg": "muted-foreground",
+      "bg": "muted",
+      "kind": "text"
+    },
+    {
+      "fg": "brand-foreground",
+      "bg": "brand",
+      "kind": "text"
+    },
+    {
+      "fg": "destructive",
+      "bg": "background",
+      "kind": "text"
+    },
+    {
+      "fg": "success",
+      "bg": "background",
+      "kind": "text"
+    },
+    {
+      "fg": "warning",
+      "bg": "background",
+      "kind": "text"
+    },
+    {
+      "fg": "ring",
+      "bg": "background",
+      "kind": "ui"
+    },
+    {
+      "fg": "ring",
+      "bg": "card",
+      "kind": "ui"
+    },
+    {
+      "fg": "input",
+      "bg": "background",
+      "kind": "ui"
+    },
+    {
+      "fg": "border",
+      "bg": "background",
+      "kind": "ui"
+    }
+  ],
+  "exceptions": {
+    "$description": "Falhas conhecidas e aceitas, com motivo e plano. match e uma regex sobre \"tema:fg/bg\". O teste falha se uma falha nova aparecer ou se uma excecao deixar de ser necessaria (remova-a).",
+    "items": [
+      {
+        "match": "^(light|[a-z]+-light):brand-foreground/brand$",
+        "reason": "Texto sobre o acento ambar claro fica em 3.93:1; ok para texto grande/negrito (3:1), abaixo de AA para corpo.",
+        "remediation": "Usar brand apenas com texto >= 14px semibold ou 18px; escurecer --brand claro em 0.3.0 (muda valor existente, requer aviso). Alto contraste ja resolve."
+      },
+      {
+        "match": "^(light|[a-z]+-light):(success|warning)/background$",
+        "reason": "Verde e ambar claros nao atingem 4.5:1 como texto sobre o fundo claro.",
+        "remediation": "Nunca usar success/warning como cor de texto corrido no tema claro; usar como preenchimento/icone (3:1 vale para icone) acompanhados de texto em foreground. Tokens de texto semantico --success-text/--warning-text planejados para 0.3.0."
+      },
+      {
+        "match": "^(light|[a-z]+-light):input/background$",
+        "reason": "A borda de campo do tema claro (1.31:1) nao atinge os 3:1 de 1.4.11; campos dependem de rotulo visivel e do anel de foco (>= 3.9:1).",
+        "remediation": "Alto contraste usa borda 8.9:1. Token aditivo --field-border (3:1) planejado para 0.3.0 e opt-in via data-contrast ou prop."
+      },
+      {
+        "match": "^[a-z-]+:border/background$",
+        "reason": "Separadores e hairlines sao decorativos; WCAG 1.4.11 nao os exige quando nao sao o unico identificador do componente.",
+        "remediation": "Componentes interativos nao podem depender apenas de --border para existir: usar preenchimento, sombra ou foco. Alto contraste cobre."
+      }
+    ]
+  }
+}

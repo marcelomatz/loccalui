@@ -1,0 +1,7 @@
+<script type="module">
+  import "@loccal/ui/wc/calendar"
+  const cal = document.querySelector("loccal-calendar")
+  cal.addEventListener("loccal-change", (e) => console.log("data", e.detail.value))
+</script>
+
+<loccal-calendar mode="single" value="2026-12-05" aria-label="Escolha uma data"></loccal-calendar>

@@ -1,0 +1,902 @@
+{
+  "accordion": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "ai-panel": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "alert": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "alert-dialog": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "app-shell": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "auth-page": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": true,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "avatar": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "badge": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": false,
+    "testedInRepo": false
+  },
+  "breadcrumb": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "button": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": true,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "button-group": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "calendar": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "card": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "chart": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": true,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "checkbox": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "collapsible": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "command": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "command-block": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "connection-status": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "container": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "context-menu": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "cta": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "data-table": {
+    "demo": true,
+    "contract": true,
+    "since": "0.2.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "desktop-shell": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "dialog": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "docs-layout": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "drawer": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "dropdown-menu": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "dropzone": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "empty": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "faq": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "feature-grid": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "field": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "file-tree": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "hash-chain": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "hero": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "history-palette": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": true,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": false,
+    "testedInRepo": false
+  },
+  "hover-card": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "input": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "input-group": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "input-otp": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "kbd": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "label": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "locale-switch": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "log-panel": {
+    "demo": true,
+    "contract": true,
+    "since": "0.2.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "menubar": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "metric-grid": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "model-list": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "navigation-menu": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "number-field": {
+    "demo": true,
+    "contract": true,
+    "since": "0.2.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": true
+  },
+  "pagination": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "pane-tree": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": true
+  },
+  "popover": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "pricing": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "progress": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "radio-group": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "resizable": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "scroll-area": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "scrollable": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "select": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "separator": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "settings-layout": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "settings-page": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "sheet": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "shell-picker": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": false,
+    "testedInRepo": false
+  },
+  "sidebar": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "site-footer": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "site-header": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "skeleton": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "slider": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "sonner": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": false,
+    "testedInRepo": false
+  },
+  "spinner": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "split-button": {
+    "demo": true,
+    "contract": true,
+    "since": "0.2.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "stat": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "status-bar": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "status-page": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "stepper": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "switch": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "table": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "tabs": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "terminal-tabs": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "terminal-view": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "testimonials": {
+    "demo": true,
+    "contract": false,
+    "since": null,
+    "labels": false,
+    "ariaOrBaseUi": false,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "textarea": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "timeline": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "toggle": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "toggle-group": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "tooltip": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "tree-view": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "window-frame": {
+    "demo": true,
+    "contract": true,
+    "since": "0.1.0",
+    "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  }
+}

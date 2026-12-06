@@ -1,0 +1,8 @@
+<!-- So CSS: o estado ativo vem de aria-selected/data-state; trocar de aba exige JavaScript. -->
+<div data-slot="tabs" data-orientation="horizontal">
+  <div data-part="list" role="tablist">
+    <button data-part="tab" role="tab" aria-selected="true" data-state="active">Geral</button>
+    <button data-part="tab" role="tab" aria-selected="false" data-state="inactive">Aparencia</button>
+  </div>
+  <div data-part="panel" role="tabpanel">Painel geral</div>
+</div>

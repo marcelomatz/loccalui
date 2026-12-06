@@ -1,0 +1,13 @@
+<script type="module">
+  import "@loccal/ui/wc/floating"
+  import "@loccal/ui/wc/button"
+</script>
+
+<loccal-context-menu>
+  <div data-part="trigger" tabindex="0" style="padding: 2rem; border: 1px dashed currentColor">Clique com o botao direito aqui</div>
+  <div data-part="content">
+    <button data-part="item" value="novo">Novo</button>
+    <button data-part="item" value="abrir">Abrir</button>
+    <button data-part="item" value="sair" data-variant="destructive">Sair</button>
+  </div>
+</loccal-context-menu>

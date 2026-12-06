@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Loccal UI - HTML puro</title>
+  <!-- Via bundler: import "@loccal/ui/wc"; via CDN: use loccal-ui.min.js e loccal-ui.css (veja cdn.html). -->
+  <link rel="stylesheet" href="./demo.css" />
+</head>
+<body>
+  <h1>Loccal UI vanilla (custom elements)</h1>
+  <div class="demo-row locale" id="locale"></div>
+
+  <h2>Button</h2>
+  <div class="demo-row">
+    <loccal-button>Padrao</loccal-button>
+    <loccal-button variant="outline">Outline</loccal-button>
+    <loccal-button variant="destructive" size="sm">Excluir</loccal-button>
+    <loccal-button loading>Salvando</loccal-button>
+    <loccal-button pressed="false" variant="secondary">Alternar</loccal-button>
+  </div>
+
+  <h2>Dialog</h2>
+  <loccal-dialog>
+    <loccal-button data-part="trigger" variant="outline">Abrir dialogo</loccal-button>
+    <div data-part="content">
+      <h2 data-part="title">Titulo do dialogo</h2>
+      <p data-part="description">Foco preso, ESC fecha e o foco volta ao botao.</p>
+      <input placeholder="Primeiro campo" />
+      <div class="demo-row"><span></span></div>
+      <button data-part="close"></button>
+    </div>
+  </loccal-dialog>
+
+  <h2>Select</h2>
+  <loccal-select name="shell" placeholder="Shell">
+    <option value="pwsh">PowerShell</option>
+    <option value="cmd" disabled>Command Prompt</option>
+    <option value="bash">Bash</option>
+    <option value="zsh">Zsh</option>
+  </loccal-select>
+
+  <h2>Tabs</h2>
+  <loccal-tabs value="a">
+    <div data-part="list">
+      <button data-part="tab" data-value="a">Geral</button>
+      <button data-part="tab" data-value="b">Aparencia</button>
+      <button data-part="tab" data-value="c" disabled>Avancado</button>
+    </div>
+    <div data-part="panel" data-value="a">Painel geral</div>
+    <div data-part="panel" data-value="b">Painel de aparencia</div>
+    <div data-part="panel" data-value="c">Painel avancado</div>
+  </loccal-tabs>
+
+  <h2>TerminalTabs + StatusBar</h2>
+  <div class="demo-frame">
+    <loccal-terminal-tabs id="tt" active-id="1"></loccal-terminal-tabs>
+    <loccal-status-bar id="sb"></loccal-status-bar>
+  </div>
+  <script type="module" src="./main.ts"></script>
+</body>
+</html>

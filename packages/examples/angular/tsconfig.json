@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "strict": true,
+    "skipLibCheck": true,
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+    "rootDir": "..",
+    "outDir": "dist",
+    "types": [],
+    "paths": {
+      "@angular/*": ["../../angular/node_modules/@angular/*"],
+      "rxjs": ["../../angular/node_modules/rxjs"],
+      "@loccal/angular": ["../../angular/dist/index.d.ts"],
+      "@loccal/core": ["../../core/dist/index.d.ts"],
+      "@loccal/ui/wc/*": ["../../ui/dist-wc/*.d.ts"]
+    }
+  },
+  "files": ["src/main.ts"],
+  "angularCompilerOptions": { "strictTemplates": true, "strictInjectionParameters": true, "strictInputAccessModifiers": true }
+}

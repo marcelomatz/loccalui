@@ -1,0 +1,134 @@
+{
+  "$description": "Tokens independentes de tema (W3C Design Tokens). Fonte unica: nao edite os artefatos de dist/.",
+  "radius": {
+    "$type": "dimension",
+    "base": { "$value": "0.625rem", "$extensions": { "loccal": { "var": "--radius" } }, "$description": "Raio de referencia; sm/md/lg/xl derivam dele." },
+    "sm": { "$value": "calc(var(--radius) * 0.6)" },
+    "md": { "$value": "calc(var(--radius) * 0.8)" },
+    "lg": { "$value": "var(--radius)" },
+    "xl": { "$value": "calc(var(--radius) * 1.4)" },
+    "2xl": { "$value": "calc(var(--radius) * 1.8)" },
+    "full": { "$value": "9999px" }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans": { "$value": "var(--font-geist), 'Geist', ui-sans-serif, system-ui, 'Segoe UI', 'Cantarell', 'Noto Sans', 'Ubuntu', sans-serif" },
+      "mono": { "$value": "var(--font-geist-mono), 'Geist Mono', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace" }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "medium": { "$value": 500 },
+      "semibold": { "$value": 600 }
+    },
+    "size": {
+      "$type": "dimension",
+      "2xs": { "$value": "0.6875rem", "$description": "11px: legendas de StatusBar e kbd" },
+      "xs": { "$value": "0.75rem", "$description": "12px: rotulos densos, metadados" },
+      "sm": { "$value": "0.8125rem", "$description": "13px: corpo desktop compacto" },
+      "base": { "$value": "0.875rem", "$description": "14px: corpo web e controles" },
+      "md": { "$value": "1rem", "$description": "16px: texto longo" },
+      "lg": { "$value": "1.125rem" },
+      "xl": { "$value": "1.25rem" },
+      "2xl": { "$value": "1.5rem" },
+      "3xl": { "$value": "1.875rem" },
+      "4xl": { "$value": "2.25rem" }
+    },
+    "leading": {
+      "$type": "number",
+      "tight": { "$value": 1.2 },
+      "snug": { "$value": 1.35 },
+      "normal": { "$value": 1.5 },
+      "relaxed": { "$value": 1.65 }
+    },
+    "tracking": {
+      "$type": "dimension",
+      "tight": { "$value": "-0.02em" },
+      "normal": { "$value": "0em" },
+      "wide": { "$value": "0.04em" }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "$description": "Escala de 4px. Densidade desktop usa de 1 a 4; web confortavel de 2 a 8.",
+    "0": { "$value": "0px" },
+    "0_5": { "$value": "2px" },
+    "1": { "$value": "4px" },
+    "1_5": { "$value": "6px" },
+    "2": { "$value": "8px" },
+    "3": { "$value": "12px" },
+    "4": { "$value": "16px" },
+    "5": { "$value": "20px" },
+    "6": { "$value": "24px" },
+    "8": { "$value": "32px" },
+    "10": { "$value": "40px" },
+    "12": { "$value": "48px" },
+    "16": { "$value": "64px" }
+  },
+  "border": {
+    "width": {
+      "$type": "dimension",
+      "hairline": { "$value": "1px" },
+      "focus": { "$value": "2px" },
+      "strong": { "$value": "2px" }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "flat": { "$value": "inset 0 0 0 1px var(--hairline)", "$description": "Inputs e areas de conteudo" },
+    "surface": { "$value": "inset 0 1px 0 0 var(--highlight), 0 0 0 1px var(--hairline), 0 1px 2px 0 oklch(0 0 0 / 0.04), 0 6px 16px -8px oklch(0 0 0 / 0.08)", "$description": "Cards, paineis, tabelas" },
+    "floating": { "$value": "inset 0 1px 0 0 var(--highlight), 0 0 0 1px var(--hairline), 0 12px 32px -12px oklch(0 0 0 / 0.28), 0 4px 10px -4px oklch(0 0 0 / 0.12)", "$description": "Menus, popovers, dialogos" }
+  },
+  "motion": {
+    "duration": {
+      "$type": "duration",
+      "instant": { "$value": "0ms" },
+      "fast": { "$value": "100ms", "$description": "Hover, foco, toggles" },
+      "base": { "$value": "160ms", "$description": "Abrir/fechar popovers e menus" },
+      "slow": { "$value": "240ms", "$description": "Dialogos, drawers, acordeoes" },
+      "slower": { "$value": "360ms", "$description": "Transicoes de pagina; use com moderacao" }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "standard": { "$value": [0.2, 0, 0, 1] },
+      "enter": { "$value": [0, 0, 0, 1] },
+      "exit": { "$value": [0.3, 0, 1, 1] },
+      "emphasized": { "$value": [0.2, 0, 0, 1.2] }
+    }
+  },
+  "z": {
+    "$type": "number",
+    "base": { "$value": 0 },
+    "sticky": { "$value": 10, "$description": "Cabecalhos de tabela, barras fixas" },
+    "titlebar": { "$value": 20 },
+    "dropdown": { "$value": 30 },
+    "overlay": { "$value": 40, "$description": "Scrim de dialogos e drawers" },
+    "modal": { "$value": 50 },
+    "popover": { "$value": 60 },
+    "toast": { "$value": 70 },
+    "tooltip": { "$value": 80 },
+    "omni": { "$value": 90, "$description": "OmniCommand, sempre acima de tudo, exceto bloqueio do SO" }
+  },
+  "breakpoint": {
+    "$type": "dimension",
+    "sm": { "$value": "640px" },
+    "md": { "$value": "768px" },
+    "lg": { "$value": "1024px" },
+    "xl": { "$value": "1280px" },
+    "2xl": { "$value": "1536px" }
+  },
+  "density": {
+    "$type": "dimension",
+    "$description": "Alturas de cromo e controles. Valores desktop sao contrato do sistema.",
+    "titlebar": { "$value": "38px" },
+    "ribbon": { "$value": "44px" },
+    "statusbar": { "$value": "24px" },
+    "control-compact": { "$value": "28px" },
+    "control-default": { "$value": "32px" },
+    "control-comfortable": { "$value": "40px" },
+    "row-compact": { "$value": "28px" },
+    "row-comfortable": { "$value": "40px" },
+    "hit-target-min": { "$value": "24px", "$description": "Alvo minimo WCAG 2.2 (2.5.8)" }
+  }
+}

@@ -1,0 +1,917 @@
+{
+  "package": "@loccal/ui",
+  "layer": "wc",
+  "components": {
+    "scrollable": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/scrollable",
+      "file": "static",
+      "elements": [
+        "loccal-scrollable"
+      ],
+      "attributes": [],
+      "variants": [
+        "thin",
+        "desktop",
+        "hidden",
+        "shadow",
+        "track"
+      ],
+      "events": []
+    },
+    "split-button": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/split-button",
+      "file": "static",
+      "elements": [
+        "loccal-split-button"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "container": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/container",
+      "file": "static",
+      "elements": [
+        "loccal-container",
+        "loccal-container-section",
+        "loccal-container-main",
+        "loccal-container-aside",
+        "loccal-container-header",
+        "loccal-container-title",
+        "loccal-container-description",
+        "loccal-container-actions"
+      ],
+      "attributes": [],
+      "sizes": [
+        "default",
+        "sm",
+        "lg",
+        "full"
+      ],
+      "events": []
+    },
+    "site-footer": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/site-footer",
+      "file": "static",
+      "elements": [
+        "loccal-site-footer",
+        "loccal-site-footer-brand",
+        "loccal-site-footer-columns",
+        "loccal-site-footer-column",
+        "loccal-site-footer-title",
+        "loccal-site-footer-link",
+        "loccal-site-footer-legal"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "hero": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/hero",
+      "file": "static",
+      "elements": [
+        "loccal-hero",
+        "loccal-hero-badge",
+        "loccal-hero-title",
+        "loccal-hero-description",
+        "loccal-hero-actions",
+        "loccal-hero-media"
+      ],
+      "attributes": [],
+      "variants": [
+        "centered",
+        "split"
+      ],
+      "events": []
+    },
+    "feature-grid": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/feature-grid",
+      "file": "static",
+      "elements": [
+        "loccal-feature-grid",
+        "loccal-feature-grid-item",
+        "loccal-feature-grid-icon",
+        "loccal-feature-grid-title",
+        "loccal-feature-grid-description"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "pricing": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/pricing",
+      "file": "static",
+      "elements": [
+        "loccal-pricing",
+        "loccal-pricing-plan",
+        "loccal-pricing-name",
+        "loccal-pricing-price",
+        "loccal-pricing-description",
+        "loccal-pricing-features",
+        "loccal-pricing-feature",
+        "loccal-pricing-action"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "cta": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/cta",
+      "file": "static",
+      "elements": [
+        "loccal-cta",
+        "loccal-cta-title",
+        "loccal-cta-description",
+        "loccal-cta-actions"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "testimonials": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/testimonials",
+      "file": "static",
+      "elements": [
+        "loccal-testimonials",
+        "loccal-testimonials-item",
+        "loccal-testimonials-quote",
+        "loccal-testimonials-author",
+        "loccal-testimonials-logos",
+        "loccal-testimonials-logo"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "faq": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/faq",
+      "file": "static",
+      "elements": [
+        "loccal-faq",
+        "loccal-faq-item",
+        "loccal-faq-question",
+        "loccal-faq-answer"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "status-page": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/status-page",
+      "file": "static",
+      "elements": [
+        "loccal-status-page",
+        "loccal-status-page-icon",
+        "loccal-status-page-title",
+        "loccal-status-page-description",
+        "loccal-status-page-actions"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "docs-layout": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/docs-layout",
+      "file": "static",
+      "elements": [
+        "loccal-docs-layout",
+        "loccal-docs-layout-nav",
+        "loccal-docs-layout-article",
+        "loccal-docs-layout-toc",
+        "loccal-docs-layout-title",
+        "loccal-docs-layout-link"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "app-shell": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/app-shell",
+      "file": "static",
+      "elements": [
+        "loccal-app-shell",
+        "loccal-app-shell-sidebar",
+        "loccal-app-shell-topbar",
+        "loccal-app-shell-content"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "desktop-shell": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/desktop-shell",
+      "file": "static",
+      "elements": [
+        "loccal-desktop-shell",
+        "loccal-desktop-shell-titlebar",
+        "loccal-desktop-shell-ribbon",
+        "loccal-desktop-shell-body",
+        "loccal-desktop-shell-statusbar"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "site-header": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/site-header",
+      "file": "static",
+      "elements": [
+        "loccal-site-header",
+        "loccal-site-header-brand",
+        "loccal-site-header-nav",
+        "loccal-site-header-link",
+        "loccal-site-header-actions"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "sidebar": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/sidebar",
+      "file": "static",
+      "elements": [
+        "loccal-sidebar",
+        "loccal-sidebar-group",
+        "loccal-sidebar-label",
+        "loccal-sidebar-item",
+        "loccal-sidebar-footer"
+      ],
+      "attributes": [],
+      "sizes": [
+        "default",
+        "rail"
+      ],
+      "events": []
+    },
+    "settings-page": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/settings-page",
+      "file": "static",
+      "elements": [
+        "loccal-settings-page",
+        "loccal-settings-page-nav",
+        "loccal-settings-page-section",
+        "loccal-settings-page-title",
+        "loccal-settings-page-description",
+        "loccal-settings-page-footer"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "auth-page": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/auth-page",
+      "file": "static",
+      "elements": [
+        "loccal-auth-page",
+        "loccal-auth-page-card",
+        "loccal-auth-page-title",
+        "loccal-auth-page-description",
+        "loccal-auth-page-form",
+        "loccal-auth-page-footer"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "log-panel": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/log-panel",
+      "file": "static",
+      "elements": [
+        "loccal-log-panel",
+        "loccal-log-panel-toolbar",
+        "loccal-log-panel-lines",
+        "loccal-log-panel-line",
+        "loccal-log-panel-time",
+        "loccal-log-panel-level",
+        "loccal-log-panel-message",
+        "loccal-log-panel-empty"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "hash-chain": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/hash-chain",
+      "file": "static",
+      "elements": [
+        "loccal-hash-chain",
+        "loccal-hash-chain-item",
+        "loccal-hash-chain-label",
+        "loccal-hash-chain-hash"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "settings-layout": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/settings-layout",
+      "file": "static",
+      "elements": [
+        "loccal-settings-layout",
+        "loccal-settings-layout-nav",
+        "loccal-settings-layout-content",
+        "loccal-settings-layout-section",
+        "loccal-settings-layout-title",
+        "loccal-settings-layout-description"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "model-list": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/model-list",
+      "file": "static",
+      "elements": [
+        "loccal-model-list",
+        "loccal-model-list-item",
+        "loccal-model-list-name",
+        "loccal-model-list-meta",
+        "loccal-model-list-badge"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "command-block": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/command-block",
+      "file": "static",
+      "elements": [
+        "loccal-command-block",
+        "loccal-command-block-header",
+        "loccal-command-block-prompt",
+        "loccal-command-block-command",
+        "loccal-command-block-output",
+        "loccal-command-block-status"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "ai-panel": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/ai-panel",
+      "file": "static",
+      "elements": [
+        "loccal-ai-panel",
+        "loccal-ai-panel-header",
+        "loccal-ai-panel-messages",
+        "loccal-ai-panel-message",
+        "loccal-ai-panel-input"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "pane-tree": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/pane-tree",
+      "file": "static",
+      "elements": [
+        "loccal-pane-tree",
+        "loccal-pane-tree-split",
+        "loccal-pane-tree-pane"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "stepper": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/stepper",
+      "file": "static",
+      "elements": [
+        "loccal-stepper",
+        "loccal-stepper-item",
+        "loccal-stepper-indicator",
+        "loccal-stepper-title",
+        "loccal-stepper-description"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "breadcrumb": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/breadcrumb",
+      "file": "static",
+      "elements": [
+        "loccal-breadcrumb",
+        "loccal-breadcrumb-list",
+        "loccal-breadcrumb-item",
+        "loccal-breadcrumb-link",
+        "loccal-breadcrumb-page",
+        "loccal-breadcrumb-separator",
+        "loccal-breadcrumb-ellipsis"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "pagination": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/pagination",
+      "file": "static",
+      "elements": [
+        "loccal-pagination",
+        "loccal-pagination-content",
+        "loccal-pagination-item",
+        "loccal-pagination-link",
+        "loccal-pagination-previous",
+        "loccal-pagination-next",
+        "loccal-pagination-ellipsis"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "timeline": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/timeline",
+      "file": "static",
+      "elements": [
+        "loccal-timeline",
+        "loccal-timeline-item",
+        "loccal-timeline-marker",
+        "loccal-timeline-content",
+        "loccal-timeline-title",
+        "loccal-timeline-time",
+        "loccal-timeline-description"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "scroll-area": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/scroll-area",
+      "file": "static",
+      "elements": [
+        "loccal-scroll-area"
+      ],
+      "attributes": [
+        "orientation"
+      ],
+      "events": []
+    },
+    "badge": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/badge",
+      "file": "static",
+      "elements": [
+        "loccal-badge"
+      ],
+      "attributes": [
+        "variant"
+      ],
+      "variants": [
+        "default",
+        "secondary",
+        "destructive",
+        "outline",
+        "success",
+        "warning"
+      ],
+      "events": []
+    },
+    "card": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/card",
+      "file": "static",
+      "elements": [
+        "loccal-card",
+        "loccal-card-header",
+        "loccal-card-title",
+        "loccal-card-description",
+        "loccal-card-action",
+        "loccal-card-content",
+        "loccal-card-footer"
+      ],
+      "attributes": [
+        "size"
+      ],
+      "sizes": [
+        "default",
+        "sm"
+      ],
+      "events": []
+    },
+    "label": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/label",
+      "file": "static",
+      "elements": [
+        "loccal-label"
+      ],
+      "attributes": [
+        "for"
+      ],
+      "events": []
+    },
+    "separator": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/separator",
+      "file": "static",
+      "elements": [
+        "loccal-separator"
+      ],
+      "attributes": [
+        "orientation",
+        "decorative"
+      ],
+      "events": []
+    },
+    "kbd": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/kbd",
+      "file": "static",
+      "elements": [
+        "loccal-kbd"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "spinner": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/spinner",
+      "file": "static",
+      "elements": [
+        "loccal-spinner"
+      ],
+      "attributes": [
+        "locale",
+        "labels"
+      ],
+      "events": []
+    },
+    "skeleton": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/skeleton",
+      "file": "static",
+      "elements": [
+        "loccal-skeleton"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "progress": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/progress",
+      "file": "static",
+      "elements": [
+        "loccal-progress",
+        "loccal-progress-indicator"
+      ],
+      "attributes": [
+        "value",
+        "max"
+      ],
+      "events": []
+    },
+    "alert": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/alert",
+      "file": "static",
+      "elements": [
+        "loccal-alert",
+        "loccal-alert-title",
+        "loccal-alert-description"
+      ],
+      "attributes": [
+        "variant"
+      ],
+      "variants": [
+        "default",
+        "destructive",
+        "success",
+        "warning"
+      ],
+      "events": []
+    },
+    "avatar": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/avatar",
+      "file": "static",
+      "elements": [
+        "loccal-avatar",
+        "loccal-avatar-image",
+        "loccal-avatar-fallback"
+      ],
+      "attributes": [
+        "size"
+      ],
+      "sizes": [
+        "default",
+        "sm",
+        "lg"
+      ],
+      "events": []
+    },
+    "empty": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/empty",
+      "file": "static",
+      "elements": [
+        "loccal-empty",
+        "loccal-empty-header",
+        "loccal-empty-media",
+        "loccal-empty-title",
+        "loccal-empty-description",
+        "loccal-empty-content"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "stat": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/stat",
+      "file": "static",
+      "elements": [
+        "loccal-stat",
+        "loccal-stat-label",
+        "loccal-stat-value",
+        "loccal-stat-delta",
+        "loccal-stat-hint"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "table": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/table",
+      "file": "static",
+      "elements": [
+        "loccal-table",
+        "loccal-table-header",
+        "loccal-table-body",
+        "loccal-table-footer",
+        "loccal-table-row",
+        "loccal-table-head",
+        "loccal-table-cell",
+        "loccal-table-caption"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "field": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/field",
+      "file": "static",
+      "elements": [
+        "loccal-field",
+        "loccal-field-label",
+        "loccal-field-description",
+        "loccal-field-error"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "input-group": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/input-group",
+      "file": "static",
+      "elements": [
+        "loccal-input-group",
+        "loccal-input-group-addon"
+      ],
+      "attributes": [
+        "orientation"
+      ],
+      "events": []
+    },
+    "button-group": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/button-group",
+      "file": "static",
+      "elements": [
+        "loccal-button-group"
+      ],
+      "attributes": [
+        "orientation"
+      ],
+      "events": []
+    },
+    "connection-status": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/connection-status",
+      "file": "static",
+      "elements": [
+        "loccal-connection-status"
+      ],
+      "attributes": [
+        "variant"
+      ],
+      "variants": [
+        "connected",
+        "connecting",
+        "disconnected",
+        "error"
+      ],
+      "events": []
+    },
+    "metric-grid": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/metric-grid",
+      "file": "static",
+      "elements": [
+        "loccal-metric-grid",
+        "loccal-metric-grid-item"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "window-frame": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/window-frame",
+      "file": "static",
+      "elements": [
+        "loccal-window-frame",
+        "loccal-window-frame-titlebar",
+        "loccal-window-frame-title",
+        "loccal-window-frame-actions",
+        "loccal-window-frame-body"
+      ],
+      "attributes": [],
+      "events": []
+    },
+    "input": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/input",
+      "file": "static",
+      "elements": [
+        "loccal-input"
+      ],
+      "attributes": [
+        "type",
+        "name",
+        "placeholder",
+        "disabled",
+        "readonly",
+        "required",
+        "invalid",
+        "value"
+      ],
+      "events": []
+    },
+    "textarea": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/textarea",
+      "file": "static",
+      "elements": [
+        "loccal-textarea"
+      ],
+      "attributes": [
+        "name",
+        "placeholder",
+        "disabled",
+        "readonly",
+        "required",
+        "invalid",
+        "value",
+        "rows"
+      ],
+      "events": []
+    },
+    "slider": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/slider",
+      "file": "static",
+      "elements": [
+        "loccal-slider"
+      ],
+      "attributes": [
+        "min",
+        "max",
+        "step",
+        "value",
+        "name",
+        "disabled",
+        "invalid"
+      ],
+      "events": []
+    },
+    "switch": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/switch",
+      "file": "toggle",
+      "elements": [
+        "loccal-switch"
+      ],
+      "attributes": [
+        "checked",
+        "disabled",
+        "required",
+        "name",
+        "value",
+        "size"
+      ],
+      "events": [
+        "loccal-checked-change"
+      ]
+    },
+    "checkbox": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/checkbox",
+      "file": "toggle",
+      "elements": [
+        "loccal-checkbox"
+      ],
+      "attributes": [
+        "checked",
+        "disabled",
+        "required",
+        "name",
+        "value"
+      ],
+      "events": [
+        "loccal-checked-change"
+      ]
+    },
+    "toggle": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/toggle",
+      "file": "toggle",
+      "elements": [
+        "loccal-toggle"
+      ],
+      "attributes": [
+        "pressed",
+        "variant",
+        "size",
+        "disabled"
+      ],
+      "events": [
+        "loccal-pressed-change"
+      ]
+    },
+    "accordion": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/accordion",
+      "file": "disclosure",
+      "elements": [
+        "loccal-accordion",
+        "loccal-accordion-item",
+        "loccal-accordion-trigger",
+        "loccal-accordion-content"
+      ],
+      "attributes": [
+        "type",
+        "collapsible",
+        "value",
+        "disabled"
+      ],
+      "events": [
+        "loccal-open-change"
+      ]
+    },
+    "collapsible": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/collapsible",
+      "file": "disclosure",
+      "elements": [
+        "loccal-collapsible",
+        "loccal-collapsible-trigger",
+        "loccal-collapsible-content"
+      ],
+      "attributes": [
+        "open",
+        "disabled"
+      ],
+      "events": [
+        "loccal-open-change"
+      ]
+    },
+    "radio-group": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/radio-group",
+      "file": "choice",
+      "elements": [
+        "loccal-radio-group",
+        "loccal-radio-group-item"
+      ],
+      "attributes": [
+        "value",
+        "disabled",
+        "orientation"
+      ],
+      "events": [
+        "loccal-value-change"
+      ]
+    },
+    "toggle-group": {
+      "since": "0.3.0",
+      "module": "@loccal/ui/wc/toggle-group",
+      "file": "choice",
+      "elements": [
+        "loccal-toggle-group",
+        "loccal-toggle-group-item"
+      ],
+      "attributes": [
+        "type",
+        "value",
+        "disabled",
+        "orientation"
+      ],
+      "events": [
+        "loccal-value-change"
+      ]
+    }
+  }
+}

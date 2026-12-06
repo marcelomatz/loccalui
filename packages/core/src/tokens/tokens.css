@@ -1,0 +1,106 @@
+/* Tokens do Loccal (nucleo). Mesmos nomes de variaveis de @loccal/ui/styles.css; vale para HTML puro, React, Vue e Svelte.
+   Valores de cor espelham app/globals.css. Camada 'loccal.tokens': estilos sem camada do app sempre vencem. */
+@layer loccal.tokens, loccal.base, loccal.components;
+
+@layer loccal.tokens {
+  :root {
+    color-scheme: light;
+    --canvas: oklch(0.975 0.002 260);
+    --background: oklch(0.99 0.0015 260);
+    --foreground: oklch(0.2 0.008 260);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.2 0.008 260);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.2 0.008 260);
+    --primary: oklch(0.21 0.008 260);
+    --primary-foreground: oklch(0.985 0.002 260);
+    --secondary: oklch(0.962 0.003 260);
+    --secondary-foreground: oklch(0.21 0.008 260);
+    --muted: oklch(0.962 0.003 260);
+    --muted-foreground: oklch(0.5 0.012 260);
+    --accent: oklch(0.952 0.004 260);
+    --accent-foreground: oklch(0.21 0.008 260);
+    --destructive: oklch(0.56 0.19 25);
+    --success: oklch(0.56 0.11 155);
+    --warning: oklch(0.68 0.13 70);
+    --border: oklch(0.912 0.004 260);
+    --input: oklch(0.9 0.005 260);
+    --hairline: oklch(0.2 0.01 260 / 0.09);
+    --highlight: oklch(1 0 0 / 0.9);
+    --brand: oklch(0.6 0.115 68);
+    --brand-foreground: oklch(0.99 0.01 80);
+    --ring: var(--brand);
+    --chart-1: var(--brand);
+    --chart-2: oklch(0.42 0.01 260);
+    --chart-3: oklch(0.6 0.01 260);
+    --chart-4: oklch(0.75 0.008 260);
+    --chart-5: oklch(0.86 0.006 260);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.98 0.002 260);
+    --sidebar-foreground: oklch(0.2 0.008 260);
+    --sidebar-primary: oklch(0.21 0.008 260);
+    --sidebar-primary-foreground: oklch(0.985 0.002 260);
+    --sidebar-accent: oklch(0.95 0.004 260);
+    --sidebar-accent-foreground: oklch(0.21 0.008 260);
+    --sidebar-border: oklch(0.915 0.004 260);
+    --sidebar-ring: var(--brand);
+  }
+  /* Densidade desktop nativa */
+  :root {
+    --loccal-titlebar-h: 38px;
+    --loccal-statusbar-h: 24px;
+    --loccal-ribbon-h: 44px;
+    --loccal-control-h: 2rem;
+    --loccal-control-h-sm: 1.75rem;
+    --loccal-control-h-xs: 1.5rem;
+    --loccal-control-h-lg: 2.25rem;
+    --loccal-font-size: 0.875rem;
+    --loccal-font-size-sm: 0.8rem;
+    --loccal-font-size-xs: 0.75rem;
+    --loccal-duration: 120ms;
+    --loccal-z-overlay: 50;
+  }
+
+  .dark,
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --canvas: oklch(0.135 0.004 260);
+    --background: oklch(0.155 0.004 260);
+    --foreground: oklch(0.955 0.003 260);
+    --card: oklch(0.183 0.005 260);
+    --card-foreground: oklch(0.955 0.003 260);
+    --popover: oklch(0.2 0.005 260);
+    --popover-foreground: oklch(0.955 0.003 260);
+    --primary: oklch(0.955 0.003 260);
+    --primary-foreground: oklch(0.17 0.005 260);
+    --secondary: oklch(0.235 0.006 260);
+    --secondary-foreground: oklch(0.955 0.003 260);
+    --muted: oklch(0.22 0.005 260);
+    --muted-foreground: oklch(0.68 0.01 260);
+    --accent: oklch(0.25 0.006 260);
+    --accent-foreground: oklch(0.955 0.003 260);
+    --destructive: oklch(0.68 0.17 24);
+    --success: oklch(0.74 0.12 155);
+    --warning: oklch(0.8 0.12 78);
+    --border: oklch(1 0 0 / 8%);
+    --input: oklch(1 0 0 / 11%);
+    --hairline: oklch(1 0 0 / 7%);
+    --highlight: oklch(1 0 0 / 5.5%);
+    --brand: oklch(0.8 0.105 78);
+    --brand-foreground: oklch(0.2 0.03 70);
+    --ring: var(--brand);
+    --chart-1: var(--brand);
+    --chart-2: oklch(0.82 0.006 260);
+    --chart-3: oklch(0.62 0.008 260);
+    --chart-4: oklch(0.45 0.008 260);
+    --chart-5: oklch(0.33 0.006 260);
+    --sidebar: oklch(0.165 0.004 260);
+    --sidebar-foreground: oklch(0.955 0.003 260);
+    --sidebar-primary: oklch(0.955 0.003 260);
+    --sidebar-primary-foreground: oklch(0.17 0.005 260);
+    --sidebar-accent: oklch(0.23 0.006 260);
+    --sidebar-accent-foreground: oklch(0.955 0.003 260);
+    --sidebar-border: oklch(1 0 0 / 7%);
+    --sidebar-ring: var(--brand);
+  }
+}

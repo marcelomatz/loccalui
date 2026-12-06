@@ -1,0 +1,9 @@
+<script type="module">
+  import "@loccal/ui/wc/data-table"
+  const table = document.querySelector("loccal-data-table")
+  table.columns = [{ key: "name", header: "Nome", sortable: true }, { key: "size", header: "Tamanho", sortable: true, align: "right", mono: true }]
+  table.rows = [{ id: "1", name: "notas.md", size: 1200 }, { id: "2", name: "app.ts", size: 8400 }, { id: "3", name: "leia-me.txt", size: 300 }]
+  table.addEventListener("loccal-activate", (e) => console.log("abrir", e.detail.row.name))
+</script>
+
+<loccal-data-table selectable caption="Arquivos"></loccal-data-table>

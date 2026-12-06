@@ -1,0 +1,112 @@
+{
+  "name": "@loccal/core",
+  "version": "0.1.0",
+  "description": "Loccal Core: nucleo headless vanilla (maquinas de estado, teclado, ARIA, foco, i18n e tokens CSS) do Loccal UI.",
+  "license": "MIT",
+  "author": "Marcelo Matzembacher",
+  "keywords": [
+    "headless",
+    "state-machine",
+    "accessibility",
+    "a11y",
+    "design-tokens"
+  ],
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist",
+    "src/tokens/tokens.css",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node ../node_modules/typescript/bin/tsc -p tsconfig.build.json",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "node ../node_modules/typescript/bin/tsc -p tsconfig.build.json --noEmit"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./machine": {
+      "types": "./dist/machine.d.ts",
+      "import": "./dist/machine.js",
+      "default": "./dist/machine.js"
+    },
+    "./i18n": {
+      "types": "./dist/i18n.d.ts",
+      "import": "./dist/i18n.js",
+      "default": "./dist/i18n.js"
+    },
+    "./labels": {
+      "types": "./dist/labels.d.ts",
+      "import": "./dist/labels.js",
+      "default": "./dist/labels.js"
+    },
+    "./a11y/focus": {
+      "types": "./dist/a11y/focus.d.ts",
+      "import": "./dist/a11y/focus.js",
+      "default": "./dist/a11y/focus.js"
+    },
+    "./a11y/ids": {
+      "types": "./dist/a11y/ids.d.ts",
+      "import": "./dist/a11y/ids.js",
+      "default": "./dist/a11y/ids.js"
+    },
+    "./machines/button": {
+      "types": "./dist/machines/button.d.ts",
+      "import": "./dist/machines/button.js",
+      "default": "./dist/machines/button.js"
+    },
+    "./machines/dialog": {
+      "types": "./dist/machines/dialog.d.ts",
+      "import": "./dist/machines/dialog.js",
+      "default": "./dist/machines/dialog.js"
+    },
+    "./machines/select": {
+      "types": "./dist/machines/select.d.ts",
+      "import": "./dist/machines/select.js",
+      "default": "./dist/machines/select.js"
+    },
+    "./machines/tabs": {
+      "types": "./dist/machines/tabs.d.ts",
+      "import": "./dist/machines/tabs.js",
+      "default": "./dist/machines/tabs.js"
+    },
+    "./machines/tab-list": {
+      "types": "./dist/machines/tab-list.d.ts",
+      "import": "./dist/machines/tab-list.js",
+      "default": "./dist/machines/tab-list.js"
+    },
+    "./machines/status-bar": {
+      "types": "./dist/machines/status-bar.d.ts",
+      "import": "./dist/machines/status-bar.js",
+      "default": "./dist/machines/status-bar.js"
+    },
+    "./tokens.css": "./src/tokens/tokens.css",
+    "./package.json": "./package.json",
+    "./dom": {
+      "types": "./dist/dom.d.ts",
+      "import": "./dist/dom.js",
+      "default": "./dist/dom.js"
+    },
+    "./icons": {
+      "types": "./dist/icons.d.ts",
+      "import": "./dist/icons.js",
+      "default": "./dist/icons.js"
+    },
+    "./icon-shapes": {
+      "types": "./dist/icon-shapes.d.ts",
+      "import": "./dist/icon-shapes.js",
+      "default": "./dist/icon-shapes.js"
+    }
+  }
+}
