@@ -39,6 +39,8 @@ type Def = {
   line?: string[]
   block?: [string, string][]
   strings?: string[]
+  /** Strings sem escapes (crase do Go): terminam no primeiro delimitador. */
+  rawStrings?: string[]
   /** Aspas triplas e semelhantes, testadas antes das strings simples. */
   multiline?: string[]
   keywords?: Set<string>
@@ -70,6 +72,7 @@ function compile(def: Def): { rules: Rule[]; classify: (id: string, next: string
     const multi = q === "`"
     rules.push(["string", sticky(new RegExp(`${esc(q)}(?:\\\\[\\s\\S]|[^\\\\${multi ? "" : "\\n"}${esc(q)}])*(?:${esc(q)}|$)`))])
   }
+  for (const q of def.rawStrings ?? []) rules.push(["string", sticky(new RegExp(`${esc(q)}[^${esc(q)}]*(?:${esc(q)}|$)`))])
   if (def.regex) rules.push(["string", sticky(/\/(?![/*])(?:\\.|\[(?:\\.|[^\]\\\n])*\]|[^/\\\n[])+\/[dgimsuvy]*/)])
   if (def.meta) rules.push(["meta", sticky(def.meta)])
   rules.push(["number", sticky(NUMBER)])
@@ -96,7 +99,7 @@ const JS_TYPES = "string number boolean any unknown never object symbol bigint A
 
 const DEFS: Partial<Record<LanguageId, Def>> = {
   javascript: { line: ["//"], block: [["/*", "*/"]], strings: ['"', "'", "`"], regex: true, keywords: words(JS_KW), constants: words(JS_CONST), pascalTypes: true, meta: /@[A-Za-z_]\w*/ },
-  go: { line: ["//"], block: [["/*", "*/"]], strings: ['"', "'", "`"], keywords: words("break case chan const continue default defer else fallthrough for func go goto if import interface map package range return select struct switch type var"), constants: words("true false nil iota"), types: words("string int int8 int16 int32 int64 uint uint8 uint16 uint32 uint64 uintptr float32 float64 complex64 complex128 bool byte rune error any comparable") },
+  go: { line: ["//"], block: [["/*", "*/"]], strings: ['"', "'"], rawStrings: ["`"], keywords: words("break case chan const continue default defer else fallthrough for func go goto if import interface map package range return select struct switch type var"), constants: words("true false nil iota"), types: words("string int int8 int16 int32 int64 uint uint8 uint16 uint32 uint64 uintptr float32 float64 complex64 complex128 bool byte rune error any comparable") },
   rust: { line: ["//"], block: [["/*", "*/"]], strings: ['"', "'"], keywords: words("as async await break const continue crate dyn else enum extern fn for if impl in let loop match mod move mut pub ref return self Self static struct super trait type unsafe use where while"), constants: words("true false None Some Ok Err"), types: words("i8 i16 i32 i64 i128 isize u8 u16 u32 u64 u128 usize f32 f64 bool char str String Vec Option Result Box Rc Arc"), pascalTypes: true, meta: /#!?\[[^\]\n]*\]/, operators: /[+\-*/%=<>!&|^~?:]+/ },
   c: { line: ["//"], block: [["/*", "*/"]], strings: ['"', "'"], keywords: words("auto break case const continue default do else enum extern for goto if inline register restrict return sizeof static struct switch typedef union volatile while"), constants: words("true false NULL"), types: words("void char short int long float double signed unsigned size_t bool uint8_t uint16_t uint32_t uint64_t int8_t int16_t int32_t int64_t FILE"), meta: /#\s*[a-z]+(?:[ \t]*<[^>\n]*>)?/ },
   cpp: { line: ["//"], block: [["/*", "*/"]], strings: ['"', "'"], keywords: words("alignas alignof and asm auto break case catch class concept const consteval constexpr constinit const_cast continue co_await co_return co_yield decltype default delete do dynamic_cast else enum explicit export extern for friend goto if inline mutable namespace new noexcept not operator or private protected public register reinterpret_cast requires return sizeof static static_assert static_cast struct switch template this throw try typedef typeid typename union using virtual volatile while override final"), constants: words("true false nullptr NULL"), types: words("void char short int long float double signed unsigned bool size_t wchar_t string vector map set unique_ptr shared_ptr optional"), meta: /#\s*[a-z]+(?:[ \t]*<[^>\n]*>)?/ },

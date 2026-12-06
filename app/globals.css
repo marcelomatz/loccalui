@@ -441,20 +441,20 @@
   --code-deleted: oklch(0.55 0.2 25);
 }
 .dark [data-slot="code-view"] {
-  --code-keyword: oklch(0.76 0.14 305);
-  --code-string: oklch(0.8 0.13 150);
-  --code-comment: oklch(0.62 0.02 260);
-  --code-number: oklch(0.82 0.12 70);
-  --code-function: oklch(0.8 0.11 245);
-  --code-type: oklch(0.8 0.1 195);
-  --code-constant: oklch(0.78 0.13 35);
-  --code-tag: oklch(0.75 0.15 15);
-  --code-attr: oklch(0.82 0.11 75);
-  --code-property: oklch(0.78 0.1 235);
-  --code-variable: oklch(0.78 0.12 335);
-  --code-meta: oklch(0.72 0.08 285);
-  --code-inserted: oklch(0.8 0.14 150);
-  --code-deleted: oklch(0.75 0.16 25);
+  --code-keyword: oklch(0.72 0.2 305);
+  --code-string: oklch(0.78 0.16 150);
+  --code-comment: oklch(0.62 0.03 260);
+  --code-number: oklch(0.8 0.16 65);
+  --code-function: oklch(0.76 0.15 245);
+  --code-type: oklch(0.78 0.13 195);
+  --code-constant: oklch(0.76 0.17 35);
+  --code-tag: oklch(0.72 0.19 15);
+  --code-attr: oklch(0.8 0.15 75);
+  --code-property: oklch(0.76 0.13 235);
+  --code-variable: oklch(0.75 0.16 335);
+  --code-meta: oklch(0.7 0.1 285);
+  --code-inserted: oklch(0.78 0.16 150);
+  --code-deleted: oklch(0.72 0.19 25);
 }
 [data-slot="code-view"] [data-t="keyword"] { color: var(--code-keyword); }
 [data-slot="code-view"] [data-t="string"] { color: var(--code-string); }

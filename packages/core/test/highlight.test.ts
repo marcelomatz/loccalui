@@ -78,3 +78,10 @@ test("entradas extremas nao travam", () => {
   assert.equal(tokenize('"aberta', "python").map((t) => t.text).join(""), '"aberta')
   assert.equal(tokenize("<div", "html").map((t) => t.text).join(""), "<div")
 })
+
+test("go: string crua com barra invertida antes da crase fecha corretamente", () => {
+  const code = "a := strings.HasPrefix(p, `~\\`)\nif x {}"
+  const t = tokenize(code, "go")
+  assert.equal(t.map((x) => x.text).join(""), code)
+  assert.ok(t.some((x) => x.type === "keyword" && x.text === "if"))
+})
