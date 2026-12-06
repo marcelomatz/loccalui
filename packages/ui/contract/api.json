@@ -1,6 +1,6 @@
 {
   "package": "@loccal/ui",
-  "baseline": "0.4.0",
+  "baseline": "0.5.0",
   "modules": {
     "accordion": {
       "since": "0.1.0",
@@ -2141,7 +2141,7 @@
             "indent": {
               "type": "string | undefined",
               "optional": true,
-              "since": "next"
+              "since": "0.5.0"
             },
             "language": {
               "type": "string | undefined",
@@ -14774,27 +14774,27 @@
       }
     },
     "lib/indent": {
-      "since": "next",
+      "since": "0.5.0",
       "exports": {
         "backspaceEdit": {
           "kind": "function",
-          "since": "next"
+          "since": "0.5.0"
         },
         "Edit": {
           "kind": "type",
-          "since": "next"
+          "since": "0.5.0"
         },
         "enterEdit": {
           "kind": "function",
-          "since": "next"
+          "since": "0.5.0"
         },
         "indentUnit": {
           "kind": "function",
-          "since": "next"
+          "since": "0.5.0"
         },
         "tabEdit": {
           "kind": "function",
-          "since": "next"
+          "since": "0.5.0"
         }
       }
     },

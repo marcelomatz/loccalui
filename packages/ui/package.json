@@ -1,6 +1,6 @@
 {
   "name": "@loccal/ui",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Loccal UI: biblioteca de componentes React com Tailwind 4, custom elements e CSS para web e desktop.",
   "license": "MIT",
   "author": "Marcelo Matzembacher",
