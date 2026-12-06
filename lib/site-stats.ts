@@ -8,9 +8,9 @@ import react from "../packages/react/package.json" with { type: "json" }
 import vue from "../packages/vue/package.json" with { type: "json" }
 import svelte from "../packages/svelte/package.json" with { type: "json" }
 import angular from "../packages/angular/package.json" with { type: "json" }
-import { iconEntries } from "./icon-data"
-import { registry } from "./registry"
-import { templates } from "./templates"
+import { iconEntries } from "./icon-data.ts"
+import { registry } from "./registry.ts"
+import { templates } from "./templates.ts"
 
 type ContractModule = { exports: Record<string, { kind: string }> }
 
