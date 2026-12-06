@@ -2,6 +2,12 @@
 
 Gerado por changesets a cada release. Entradas prefixadas pelo nome do componente.
 
+## 0.4.0
+
+### Minor
+
+- code-editor: componente novo. Editor de codigo sem dependencias (textarea sobre a camada colorida de `code-view`), com numeracao, Tab, indentacao automatica, `onSave` (Ctrl/Cmd+S), `readOnly`, linha inicial e fonte configuravel
+
 ## 0.3.0
 
 ### Minor

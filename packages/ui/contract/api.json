@@ -1,6 +1,6 @@
 {
   "package": "@loccal/ui",
-  "baseline": "0.3.0",
+  "baseline": "0.4.0",
   "modules": {
     "accordion": {
       "since": "0.1.0",
@@ -2103,6 +2103,96 @@
         "Checkbox": {
           "kind": "function",
           "since": "0.1.0"
+        }
+      }
+    },
+    "code-editor": {
+      "since": "0.4.0",
+      "exports": {
+        "CodeEditor": {
+          "kind": "function",
+          "since": "0.4.0",
+          "props": {
+            "aria-label": {
+              "type": "string | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "autoFocus": {
+              "type": "boolean | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "className": {
+              "type": "string | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "fileName": {
+              "type": "string | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "fontSize": {
+              "type": "number | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "language": {
+              "type": "string | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "line": {
+              "type": "number | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "lineHeight": {
+              "type": "number | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "lineNumbers": {
+              "type": "boolean | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "onSave": {
+              "type": "((value: string) => void) | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "onValueChange": {
+              "type": "(value: string) => void",
+              "optional": false,
+              "since": "0.4.0"
+            },
+            "readOnly": {
+              "type": "boolean | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "style": {
+              "type": "CSSProperties | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "tabSize": {
+              "type": "number | undefined",
+              "optional": true,
+              "since": "0.4.0"
+            },
+            "value": {
+              "type": "string",
+              "optional": false,
+              "since": "0.4.0"
+            }
+          }
+        },
+        "CodeEditorProps": {
+          "kind": "type",
+          "since": "0.4.0"
         }
       }
     },
