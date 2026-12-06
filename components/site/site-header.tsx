@@ -1,3 +1,4 @@
+import { uiVersion } from "@/lib/site-stats"
 import { SiteHeader as SiteHeaderBlock } from "@/components/blocks/site-header"
 import { CommandSearch } from "@/components/site/command-search"
 import { Logo } from "@/components/site/logo"
@@ -21,7 +22,7 @@ export function SiteHeader() {
       className="[&>div]:max-w-screen-2xl"
       leading={<MobileNav />}
       brand={<Logo />}
-      meta={<Badge variant="outline" className="hidden font-mono lg:inline-flex">v0.2</Badge>}
+      meta={<Badge variant="outline" className="hidden font-mono lg:inline-flex">v{uiVersion}</Badge>}
       links={links}
       labels={{ navigation: "Principal" }}
       actions={

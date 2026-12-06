@@ -149,6 +149,26 @@
     "dataSlot": true,
     "testedInRepo": false
   },
+  "code-editor": {
+    "demo": true,
+    "contract": true,
+    "since": "0.4.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "code-view": {
+    "demo": true,
+    "contract": true,
+    "since": "0.3.0",
+    "labels": false,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
   "collapsible": {
     "demo": true,
     "contract": true,
@@ -334,6 +354,16 @@
     "contract": true,
     "since": "0.1.0",
     "labels": true,
+    "ariaOrBaseUi": true,
+    "rawColors": false,
+    "dataSlot": true,
+    "testedInRepo": false
+  },
+  "file-type-icon": {
+    "demo": true,
+    "contract": true,
+    "since": "0.3.0",
+    "labels": false,
     "ariaOrBaseUi": true,
     "rawColors": false,
     "dataSlot": true,

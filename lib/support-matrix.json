@@ -1,5 +1,5 @@
 {
-  "total": 90,
+  "total": 93,
   "targets": [
     "vanilla",
     "css",
@@ -13,37 +13,37 @@
     "vanilla": {
       "full": 76,
       "partial": 14,
-      "absent": 0
+      "absent": 3
     },
     "css": {
       "full": 54,
       "partial": 34,
-      "absent": 2
+      "absent": 5
     },
     "react": {
-      "full": 73,
+      "full": 76,
       "partial": 17,
       "absent": 0
     },
     "next": {
-      "full": 73,
+      "full": 76,
       "partial": 17,
       "absent": 0
     },
     "vue": {
       "full": 76,
       "partial": 14,
-      "absent": 0
+      "absent": 3
     },
     "svelte": {
       "full": 76,
       "partial": 14,
-      "absent": 0
+      "absent": 3
     },
     "angular": {
       "full": 76,
       "partial": 14,
-      "absent": 0
+      "absent": 3
     }
   },
   "components": {
@@ -893,6 +893,45 @@
       "angular": "full",
       "client": true,
       "features": []
+    },
+    "file-type-icon": {
+      "vanilla": "absent",
+      "css": "absent",
+      "react": "full",
+      "next": "full",
+      "vue": "absent",
+      "svelte": "absent",
+      "angular": "absent",
+      "client": true,
+      "features": []
+    },
+    "code-view": {
+      "vanilla": "absent",
+      "css": "absent",
+      "react": "full",
+      "next": "full",
+      "vue": "absent",
+      "svelte": "absent",
+      "angular": "absent",
+      "client": true,
+      "features": [
+        "tabular",
+        "sticky"
+      ]
+    },
+    "code-editor": {
+      "vanilla": "absent",
+      "css": "absent",
+      "react": "full",
+      "next": "full",
+      "vue": "absent",
+      "svelte": "absent",
+      "angular": "absent",
+      "client": true,
+      "features": [
+        "scrollbar",
+        "tabular"
+      ]
     },
     "command-block": {
       "vanilla": "partial",
