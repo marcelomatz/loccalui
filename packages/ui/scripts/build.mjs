@@ -14,7 +14,7 @@ const require = createRequire(join(repoRoot, "package.json"))
 const ts = require("typescript")
 
 // Modulos de lib que pertencem ao site de docs e nao fazem parte do pacote.
-const LIB_EXCLUDE = new Set(["registry", "highlight", "component-status", "foundations", "patterns-copy", "templates", "contract-info", "css-features", "docs-structure", "frameworks", "markdown", "support"])
+const LIB_EXCLUDE = new Set(["registry", "highlight", "component-status", "foundations", "patterns-copy", "templates", "contract-info", "css-features", "docs-structure", "frameworks", "markdown", "support", "site-stats"])
 
 export function listSources() {
   const out = []
