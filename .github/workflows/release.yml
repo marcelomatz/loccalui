@@ -2,31 +2,49 @@ name: release
 on:
   push:
     branches: [main]
-concurrency: release
+  pull_request:
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  release:
+  site:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      pull-requests: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-          registry-url: https://registry.npmjs.org
       - run: npm ci
       - run: npm run tokens:build
       - run: npx next typegen
       - run: npm run typecheck
       - run: npm test
       - run: npm test --prefix packages/ui
+  publish:
+    # Publica quando o PR de versao do changesets e mergeado. Sem o segredo NPM_TOKEN, o job e ignorado.
+    needs: site
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        if: env.NPM_TOKEN != ''
+      - uses: actions/setup-node@v4
+        if: env.NPM_TOKEN != ''
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - run: npm ci
+        if: env.NPM_TOKEN != ''
       - uses: changesets/action@v1
-        # Publica quando o PR de versao e mergeado; exige o segredo NPM_TOKEN (sem ele, a publicacao falha, nada e enviado).
+        if: env.NPM_TOKEN != ''
         with:
           version: npx changeset version && node packages/ui/scripts/contract.mjs stamp
           publish: npm publish --access public --prefix packages/ui
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
