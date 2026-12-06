@@ -16,6 +16,8 @@ jobs:
           node-version: 24
           registry-url: https://registry.npmjs.org
       - run: npm ci
+      - run: npm run tokens:build
+      - run: npx next typegen
       - run: npm run typecheck
       - run: npm test
       - run: npm test --prefix packages/ui

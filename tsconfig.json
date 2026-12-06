@@ -20,7 +20,9 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@loccal/core": ["./packages/core/src/index.ts"],
+      "@loccal/core/*": ["./packages/core/src/*"]
     }
   },
   "include": [
@@ -30,5 +32,5 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts"
   ],
-  "exclude": ["node_modules", "packages/examples", "packages/angular", "packages/snippets"]
+  "exclude": ["node_modules", "packages/examples", "packages/angular", "packages/snippets", "packages/react", "packages/vue", "packages/svelte", "packages/ui/wc/test", "packages/vite-plugins.ts", "packages/vitest.config.ts", "packages/tools"]
 }
