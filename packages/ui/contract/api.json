@@ -2138,6 +2138,11 @@
               "optional": true,
               "since": "0.4.0"
             },
+            "indent": {
+              "type": "string | undefined",
+              "optional": true,
+              "since": "next"
+            },
             "language": {
               "type": "string | undefined",
               "optional": true,
@@ -14765,6 +14770,31 @@
         "shapeToSvg": {
           "kind": "function",
           "since": "0.2.0"
+        }
+      }
+    },
+    "lib/indent": {
+      "since": "next",
+      "exports": {
+        "backspaceEdit": {
+          "kind": "function",
+          "since": "next"
+        },
+        "Edit": {
+          "kind": "type",
+          "since": "next"
+        },
+        "enterEdit": {
+          "kind": "function",
+          "since": "next"
+        },
+        "indentUnit": {
+          "kind": "function",
+          "since": "next"
+        },
+        "tabEdit": {
+          "kind": "function",
+          "since": "next"
         }
       }
     },

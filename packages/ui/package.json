@@ -559,6 +559,11 @@
       "import": "./dist/lib/icon-shapes.js",
       "default": "./dist/lib/icon-shapes.js"
     },
+    "./lib/indent": {
+      "types": "./dist/lib/indent.d.ts",
+      "import": "./dist/lib/indent.js",
+      "default": "./dist/lib/indent.js"
+    },
     "./lib/log-filter": {
       "types": "./dist/lib/log-filter.d.ts",
       "import": "./dist/lib/log-filter.js",

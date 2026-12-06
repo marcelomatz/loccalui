@@ -1,6 +1,7 @@
 "use client"
 
 import * as React from "react"
+import { backspaceEdit, enterEdit, indentUnit, tabEdit, type Edit } from "@/lib/indent"
 import { languageForFile, tokenizeLinesOf, type LanguageId } from "@/lib/syntax"
 import { cn } from "@/lib/utils"
 
@@ -21,8 +22,10 @@ type CodeEditorProps = {
   fontSize?: number
   /** Altura de cada linha em px (padrao: 1,55 x fontSize). */
   lineHeight?: number
-  /** Largura de um Tab em colunas (padrao 4). */
+  /** Largura de um Tab em colunas (padrao: 4 com tab; com espacos, a largura da unidade). */
   tabSize?: number
+  /** Unidade de identacao: um tab ("\t") ou espacos (ex.: "  "). Sem valor, deduzida do arquivo: Go e Makefile usam tab; nos demais, tabs, 2 ou 4 espacos detectados no texto (padrao 2). */
+  indent?: string
   /** Foco automatico ao montar. */
   autoFocus?: boolean
   /** Linha (1-based) onde colocar o cursor ao montar. */
@@ -50,7 +53,8 @@ function CodeEditor({
   lineNumbers = true,
   fontSize = 13,
   lineHeight,
-  tabSize = 4,
+  tabSize: tabSizeProp,
+  indent,
   autoFocus = true,
   line,
   readOnly,
@@ -65,6 +69,8 @@ function CodeEditor({
     const raw = deferred.split("\n")
     return raw.length > HIGHLIGHT_LIMIT ? raw.map((l) => [{ type: "plain" as const, text: l }]) : tokenizeLinesOf(deferred, lang)
   }, [deferred, lang])
+  const unit = indent ?? (lang === "go" || lang === "makefile" ? "\t" : indentUnit(fileName ?? "", value))
+  const tabSize = tabSizeProp ?? (unit === "\t" ? 4 : unit.length)
   const count = value.split("\n").length
   const ta = React.useRef<HTMLTextAreaElement>(null)
   const layer = React.useRef<HTMLDivElement>(null)
@@ -97,11 +103,15 @@ function CodeEditor({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  const insert = (el: HTMLTextAreaElement, text: string) => {
-    // execCommand preserva o desfazer (Ctrl+Z); setRangeText e o plano B.
-    if (document.execCommand?.("insertText", false, text)) return
-    el.setRangeText(text, el.selectionStart, el.selectionEnd, "end")
-    onValueChange(el.value)
+  /** Aplica a edicao preservando o desfazer (execCommand); setRangeText e o plano B. */
+  const apply = (el: HTMLTextAreaElement, ed: Edit) => {
+    el.setSelectionRange(ed.from, ed.to)
+    const ok = ed.text === "" ? document.execCommand?.("delete") : document.execCommand?.("insertText", false, ed.text)
+    if (!ok) {
+      el.setRangeText(ed.text, ed.from, ed.to, "end")
+      onValueChange(el.value)
+    }
+    el.setSelectionRange(ed.selStart, ed.selEnd)
   }
 
   const onKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
@@ -112,17 +122,17 @@ function CodeEditor({
       onSave(el.value)
       return
     }
-    if (readOnly || e.ctrlKey || e.metaKey || e.altKey) return
-    if (e.key === "Tab" && !e.shiftKey) {
-      e.preventDefault()
-      insert(el, lang === "go" || lang === "makefile" ? "\t" : "  ")
-    } else if (e.key === "Enter" && !e.shiftKey) {
-      // Mantem a indentacao da linha atual.
-      const start = el.value.lastIndexOf("\n", el.selectionStart - 1) + 1
-      const indent = /^[ \t]*/.exec(el.value.slice(start, el.selectionStart))?.[0] ?? ""
-      e.preventDefault()
-      insert(el, "\n" + indent)
-    }
+    if (readOnly || e.altKey || e.nativeEvent.isComposing) return
+    const { value: v, selectionStart: a, selectionEnd: b } = el
+    const mod = e.ctrlKey || e.metaKey
+    let edit: Edit | null = null
+    if (e.key === "Tab" && !mod) edit = tabEdit(v, a, b, e.shiftKey, unit)
+    else if (mod && (e.key === "]" || e.key === "[")) edit = tabEdit(v, a, b, e.key === "[", unit)
+    else if (e.key === "Enter" && !mod && !e.shiftKey) edit = enterEdit(v, a, b, unit)
+    else if (e.key === "Backspace" && !mod && !e.shiftKey) edit = backspaceEdit(v, a, b, unit)
+    if (!edit) return
+    e.preventDefault()
+    apply(el, edit)
   }
 
   const font: React.CSSProperties = { fontSize, lineHeight: `${lh}px`, fontVariantLigatures: "none", tabSize, ...style }
