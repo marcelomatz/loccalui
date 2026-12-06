@@ -25,7 +25,7 @@ export default function BlocksPage() {
   return (
     <>
       <SiteHeader />
-      <main className="mx-auto flex max-w-screen-xl flex-col gap-16 px-4 py-12 md:px-6">
+      <main className="mx-auto flex max-w-[1680px] flex-col gap-16 px-4 py-12 md:px-6">
         <DocHeader
           eyebrow="Blocos"
           title="Composições prontas para produção"

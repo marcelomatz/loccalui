@@ -17,7 +17,7 @@ export default function TemplatesPage() {
   return (
     <>
       <SiteHeader />
-      <main className="mx-auto flex w-full min-w-0 max-w-screen-xl flex-col gap-14 px-4 py-12 md:px-6">
+      <main className="mx-auto flex w-full min-w-0 max-w-[1680px] flex-col gap-14 px-4 py-12 md:px-6">
         <DocHeader eyebrow="Modelos" title="Comece por um modelo pronto" description={`${templates.length} modelos completos, com pré-visualização ao vivo e código para copiar e colar. Cada um usa apenas componentes do Loccal UI.`} />
         {templateGroups.map((g) => (
           <section key={g.id} aria-labelledby={`g-${g.id}`} className="flex flex-col gap-5">

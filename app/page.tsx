@@ -91,7 +91,7 @@ export default async function HomePage() {
   return (
     <>
       <SiteHeader />
-      <Main>
+      <Main className="[&_[data-slot=container]]:max-w-[1680px]">
         <Hero
           layout="split"
           badge={

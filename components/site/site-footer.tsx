@@ -13,7 +13,7 @@ export function SiteFooter() {
   return (
     <SiteFooterBlock
       size="full"
-      className="[&>div]:max-w-screen-2xl"
+      className="[&>div]:max-w-[1680px]"
       brand={<Logo />}
       description="Biblioteca de interface para web e desktop."
       columns={columns}

@@ -19,7 +19,7 @@ export function SiteHeader() {
   return (
     <SiteHeaderBlock
       size="full"
-      className="[&>div]:max-w-screen-2xl"
+      className="[&>div]:max-w-[1680px]"
       leading={<MobileNav />}
       brand={<Logo />}
       meta={<Badge variant="outline" className="hidden font-mono lg:inline-flex">v{uiVersion}</Badge>}
