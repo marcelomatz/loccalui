@@ -424,3 +424,53 @@
     radial-gradient(farthest-side at 100% 50%, color-mix(in oklch, var(--foreground) 16%, transparent), transparent) right / 10px 100% no-repeat scroll;
   background-color: var(--scroll-bg);
 }
+
+/* Realce de sintaxe do CodeView (ver components/ui/code-view.tsx). Cores calibradas para os dois temas. */
+[data-slot="code-view"] {
+  --code-keyword: oklch(0.52 0.2 300);
+  --code-string: oklch(0.5 0.14 150);
+  --code-comment: oklch(0.55 0.02 260);
+  --code-number: oklch(0.55 0.16 50);
+  --code-function: oklch(0.5 0.15 250);
+  --code-type: oklch(0.52 0.13 200);
+  --code-constant: oklch(0.55 0.17 30);
+  --code-tag: oklch(0.52 0.19 20);
+  --code-attr: oklch(0.55 0.15 70);
+  --code-property: oklch(0.5 0.14 240);
+  --code-variable: oklch(0.52 0.15 330);
+  --code-meta: oklch(0.55 0.1 280);
+  --code-inserted: oklch(0.5 0.15 150);
+  --code-deleted: oklch(0.55 0.2 25);
+}
+.dark [data-slot="code-view"] {
+  --code-keyword: oklch(0.76 0.14 305);
+  --code-string: oklch(0.8 0.13 150);
+  --code-comment: oklch(0.62 0.02 260);
+  --code-number: oklch(0.82 0.12 70);
+  --code-function: oklch(0.8 0.11 245);
+  --code-type: oklch(0.8 0.1 195);
+  --code-constant: oklch(0.78 0.13 35);
+  --code-tag: oklch(0.75 0.15 15);
+  --code-attr: oklch(0.82 0.11 75);
+  --code-property: oklch(0.78 0.1 235);
+  --code-variable: oklch(0.78 0.12 335);
+  --code-meta: oklch(0.72 0.08 285);
+  --code-inserted: oklch(0.8 0.14 150);
+  --code-deleted: oklch(0.75 0.16 25);
+}
+[data-slot="code-view"] [data-t="keyword"] { color: var(--code-keyword); }
+[data-slot="code-view"] [data-t="string"] { color: var(--code-string); }
+[data-slot="code-view"] [data-t="comment"] { color: var(--code-comment); font-style: italic; }
+[data-slot="code-view"] [data-t="number"] { color: var(--code-number); }
+[data-slot="code-view"] [data-t="function"] { color: var(--code-function); }
+[data-slot="code-view"] [data-t="type"] { color: var(--code-type); }
+[data-slot="code-view"] [data-t="constant"] { color: var(--code-constant); }
+[data-slot="code-view"] [data-t="tag"] { color: var(--code-tag); }
+[data-slot="code-view"] [data-t="attr"] { color: var(--code-attr); }
+[data-slot="code-view"] [data-t="property"] { color: var(--code-property); }
+[data-slot="code-view"] [data-t="variable"] { color: var(--code-variable); }
+[data-slot="code-view"] [data-t="meta"] { color: var(--code-meta); }
+[data-slot="code-view"] [data-t="heading"] { color: var(--code-function); font-weight: 600; }
+[data-slot="code-view"] [data-t="inserted"] { color: var(--code-inserted); }
+[data-slot="code-view"] [data-t="deleted"] { color: var(--code-deleted); }
+[data-slot="code-view"] [data-t="operator"], [data-slot="code-view"] [data-t="punctuation"] { color: color-mix(in oklch, var(--foreground) 72%, transparent); }
